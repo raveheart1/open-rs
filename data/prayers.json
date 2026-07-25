@@ -1,0 +1,14 @@
+[
+  { "id": "thick_skin", "name": "Thick Skin", "level": 1, "drainPerTick": 0.04, "effect": { "kind": "defence", "mult": 1.05 } },
+  { "id": "burst_of_strength", "name": "Burst of Strength", "level": 4, "drainPerTick": 0.04, "effect": { "kind": "strength", "mult": 1.05 } },
+  { "id": "clarity_of_thought", "name": "Clarity of Thought", "level": 7, "drainPerTick": 0.04, "effect": { "kind": "attack", "mult": 1.05 } },
+  { "id": "rock_skin", "name": "Rock Skin", "level": 10, "drainPerTick": 0.1, "effect": { "kind": "defence", "mult": 1.1 } },
+  { "id": "superhuman_strength", "name": "Superhuman Strength", "level": 13, "drainPerTick": 0.1, "effect": { "kind": "strength", "mult": 1.1 } },
+  { "id": "improved_reflexes", "name": "Improved Reflexes", "level": 16, "drainPerTick": 0.1, "effect": { "kind": "attack", "mult": 1.1 } },
+  { "id": "rapid_restore", "name": "Rapid Restore", "level": 19, "drainPerTick": 0.03, "effect": { "kind": "restore" } },
+  { "id": "ultimate_strength", "name": "Ultimate Strength", "level": 25, "drainPerTick": 0.15, "effect": { "kind": "strength", "mult": 1.15 } },
+  { "id": "steel_skin", "name": "Steel Skin", "level": 28, "drainPerTick": 0.15, "effect": { "kind": "defence", "mult": 1.15 } },
+  { "id": "protect_from_magic", "name": "Protect from Magic", "level": 37, "drainPerTick": 0.15, "effect": { "kind": "protect_magic" } },
+  { "id": "protect_from_missiles", "name": "Protect from Missiles", "level": 40, "drainPerTick": 0.15, "effect": { "kind": "protect_ranged" } },
+  { "id": "protect_from_melee", "name": "Protect from Melee", "level": 43, "drainPerTick": 0.15, "effect": { "kind": "protect_melee" } }
+]

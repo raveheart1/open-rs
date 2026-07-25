@@ -1,0 +1,18 @@
+[
+  { "id": "wind_strike", "name": "Wind Strike", "level": 1, "xp": 5.5, "maxHit": 2, "runes": { "air_rune": 1, "mind_rune": 1 }, "icon": { "shape": "rune", "c1": "#b0d8e8", "c2": "#e8e8e8" } },
+  { "id": "water_strike", "name": "Water Strike", "level": 5, "xp": 7.5, "maxHit": 4, "runes": { "water_rune": 1, "air_rune": 1, "mind_rune": 1 }, "icon": { "shape": "rune", "c1": "#3a6ab0", "c2": "#b0d8e8" } },
+  { "id": "earth_strike", "name": "Earth Strike", "level": 9, "xp": 9.5, "maxHit": 6, "runes": { "earth_rune": 2, "air_rune": 1, "mind_rune": 1 }, "icon": { "shape": "rune", "c1": "#5a7a3a", "c2": "#b0a080" } },
+  { "id": "fire_strike", "name": "Fire Strike", "level": 13, "xp": 11.5, "maxHit": 8, "runes": { "fire_rune": 3, "air_rune": 2, "mind_rune": 1 }, "icon": { "shape": "rune", "c1": "#e86a2a", "c2": "#e8b080" } },
+  { "id": "wind_bolt", "name": "Wind Bolt", "level": 17, "xp": 13.5, "maxHit": 9, "runes": { "air_rune": 2, "chaos_rune": 1 }, "icon": { "shape": "rune", "c1": "#b0d8e8", "c2": "#8a3a3a" } },
+  { "id": "water_bolt", "name": "Water Bolt", "level": 23, "xp": 16.5, "maxHit": 10, "runes": { "water_rune": 2, "air_rune": 2, "chaos_rune": 1 }, "icon": { "shape": "rune", "c1": "#3a6ab0", "c2": "#8a3a3a" } },
+  { "id": "earth_bolt", "name": "Earth Bolt", "level": 29, "xp": 19.5, "maxHit": 11, "runes": { "earth_rune": 3, "air_rune": 2, "chaos_rune": 1 }, "icon": { "shape": "rune", "c1": "#5a7a3a", "c2": "#8a3a3a" } },
+  { "id": "fire_bolt", "name": "Fire Bolt", "level": 35, "xp": 22.5, "maxHit": 12, "runes": { "fire_rune": 4, "air_rune": 3, "chaos_rune": 1 }, "icon": { "shape": "rune", "c1": "#e86a2a", "c2": "#8a3a3a" } },
+  { "id": "wind_blast", "name": "Wind Blast", "level": 41, "xp": 25.5, "maxHit": 13, "runes": { "air_rune": 3, "death_rune": 1 }, "icon": { "shape": "rune", "c1": "#b0d8e8", "c2": "#2a2a2a" } },
+  { "id": "water_blast", "name": "Water Blast", "level": 47, "xp": 28.5, "maxHit": 14, "runes": { "water_rune": 3, "air_rune": 3, "death_rune": 1 }, "icon": { "shape": "rune", "c1": "#3a6ab0", "c2": "#2a2a2a" } },
+  { "id": "earth_blast", "name": "Earth Blast", "level": 53, "xp": 31.5, "maxHit": 15, "runes": { "earth_rune": 4, "air_rune": 3, "death_rune": 1 }, "icon": { "shape": "rune", "c1": "#5a7a3a", "c2": "#2a2a2a" } },
+  { "id": "fire_blast", "name": "Fire Blast", "level": 59, "xp": 34.5, "maxHit": 16, "runes": { "fire_rune": 5, "air_rune": 4, "death_rune": 1 }, "icon": { "shape": "rune", "c1": "#e86a2a", "c2": "#2a2a2a" } },
+  { "id": "wind_wave", "name": "Wind Wave", "level": 62, "xp": 36, "maxHit": 17, "runes": { "air_rune": 5, "blood_rune": 1 }, "icon": { "shape": "rune", "c1": "#b0d8e8", "c2": "#a01a1a" } },
+  { "id": "water_wave", "name": "Water Wave", "level": 65, "xp": 37.5, "maxHit": 18, "runes": { "water_rune": 7, "air_rune": 5, "blood_rune": 1 }, "icon": { "shape": "rune", "c1": "#3a6ab0", "c2": "#a01a1a" } },
+  { "id": "earth_wave", "name": "Earth Wave", "level": 70, "xp": 40, "maxHit": 19, "runes": { "earth_rune": 7, "air_rune": 5, "blood_rune": 1 }, "icon": { "shape": "rune", "c1": "#5a7a3a", "c2": "#a01a1a" } },
+  { "id": "fire_wave", "name": "Fire Wave", "level": 75, "xp": 42.5, "maxHit": 20, "runes": { "fire_rune": 7, "air_rune": 5, "blood_rune": 1 }, "icon": { "shape": "rune", "c1": "#e86a2a", "c2": "#a01a1a" } }
+]

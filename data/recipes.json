@@ -1,0 +1,808 @@
+[
+  {
+    "type": "smelt",
+    "level": 1,
+    "xp": 6.25,
+    "inputs": {
+      "copper_ore": 1,
+      "tin_ore": 1
+    },
+    "output": {
+      "item": "bronze_bar",
+      "qty": 1
+    },
+    "name": "Bronze bar"
+  },
+  {
+    "type": "smelt",
+    "level": 15,
+    "xp": 12.5,
+    "inputs": {
+      "iron_ore": 1
+    },
+    "output": {
+      "item": "iron_bar",
+      "qty": 1
+    },
+    "name": "Iron bar"
+  },
+  {
+    "type": "smelt",
+    "level": 30,
+    "xp": 17.5,
+    "inputs": {
+      "iron_ore": 1,
+      "coal": 2
+    },
+    "output": {
+      "item": "steel_bar",
+      "qty": 1
+    },
+    "name": "Steel bar"
+  },
+  {
+    "type": "smith",
+    "level": 1,
+    "xp": 12.5,
+    "bars": {
+      "bronze_bar": 1
+    },
+    "output": {
+      "item": "bronze_dagger",
+      "qty": 1
+    },
+    "name": "Bronze dagger"
+  },
+  {
+    "type": "smith",
+    "level": 4,
+    "xp": 12.5,
+    "bars": {
+      "bronze_bar": 1
+    },
+    "output": {
+      "item": "bronze_sword",
+      "qty": 1
+    },
+    "name": "Bronze sword"
+  },
+  {
+    "type": "smith",
+    "level": 3,
+    "xp": 12.5,
+    "bars": {
+      "bronze_bar": 1
+    },
+    "output": {
+      "item": "bronze_med_helm",
+      "qty": 1
+    },
+    "name": "Bronze med helm"
+  },
+  {
+    "type": "smith",
+    "level": 5,
+    "xp": 25,
+    "bars": {
+      "bronze_bar": 2
+    },
+    "output": {
+      "item": "bronze_scimitar",
+      "qty": 1
+    },
+    "name": "Bronze scimitar"
+  },
+  {
+    "type": "smith",
+    "level": 7,
+    "xp": 25,
+    "bars": {
+      "bronze_bar": 2
+    },
+    "output": {
+      "item": "bronze_full_helm",
+      "qty": 1
+    },
+    "name": "Bronze full helm"
+  },
+  {
+    "type": "smith",
+    "level": 6,
+    "xp": 37.5,
+    "bars": {
+      "bronze_bar": 3
+    },
+    "output": {
+      "item": "bronze_platelegs",
+      "qty": 1
+    },
+    "name": "Bronze platelegs"
+  },
+  {
+    "type": "smith",
+    "level": 12,
+    "xp": 37.5,
+    "bars": {
+      "bronze_bar": 3
+    },
+    "output": {
+      "item": "bronze_kiteshield",
+      "qty": 1
+    },
+    "name": "Bronze kiteshield"
+  },
+  {
+    "type": "smith",
+    "level": 11,
+    "xp": 37.5,
+    "bars": {
+      "bronze_bar": 3
+    },
+    "output": {
+      "item": "bronze_chainbody",
+      "qty": 1
+    },
+    "name": "Bronze chainbody"
+  },
+  {
+    "type": "smith",
+    "level": 9,
+    "xp": 37.5,
+    "bars": {
+      "bronze_bar": 3
+    },
+    "output": {
+      "item": "bronze_2h_sword",
+      "qty": 1
+    },
+    "name": "Bronze 2h sword"
+  },
+  {
+    "type": "smith",
+    "level": 18,
+    "xp": 62.5,
+    "bars": {
+      "bronze_bar": 5
+    },
+    "output": {
+      "item": "bronze_platebody",
+      "qty": 1
+    },
+    "name": "Bronze platebody"
+  },
+  {
+    "type": "smith",
+    "level": 16,
+    "xp": 25,
+    "bars": {
+      "iron_bar": 1
+    },
+    "output": {
+      "item": "iron_dagger",
+      "qty": 1
+    },
+    "name": "Iron dagger"
+  },
+  {
+    "type": "smith",
+    "level": 19,
+    "xp": 25,
+    "bars": {
+      "iron_bar": 1
+    },
+    "output": {
+      "item": "iron_sword",
+      "qty": 1
+    },
+    "name": "Iron sword"
+  },
+  {
+    "type": "smith",
+    "level": 18,
+    "xp": 25,
+    "bars": {
+      "iron_bar": 1
+    },
+    "output": {
+      "item": "iron_med_helm",
+      "qty": 1
+    },
+    "name": "Iron med helm"
+  },
+  {
+    "type": "smith",
+    "level": 20,
+    "xp": 50,
+    "bars": {
+      "iron_bar": 2
+    },
+    "output": {
+      "item": "iron_scimitar",
+      "qty": 1
+    },
+    "name": "Iron scimitar"
+  },
+  {
+    "type": "smith",
+    "level": 22,
+    "xp": 50,
+    "bars": {
+      "iron_bar": 2
+    },
+    "output": {
+      "item": "iron_full_helm",
+      "qty": 1
+    },
+    "name": "Iron full helm"
+  },
+  {
+    "type": "smith",
+    "level": 21,
+    "xp": 75,
+    "bars": {
+      "iron_bar": 3
+    },
+    "output": {
+      "item": "iron_platelegs",
+      "qty": 1
+    },
+    "name": "Iron platelegs"
+  },
+  {
+    "type": "smith",
+    "level": 27,
+    "xp": 75,
+    "bars": {
+      "iron_bar": 3
+    },
+    "output": {
+      "item": "iron_kiteshield",
+      "qty": 1
+    },
+    "name": "Iron kiteshield"
+  },
+  {
+    "type": "smith",
+    "level": 26,
+    "xp": 75,
+    "bars": {
+      "iron_bar": 3
+    },
+    "output": {
+      "item": "iron_chainbody",
+      "qty": 1
+    },
+    "name": "Iron chainbody"
+  },
+  {
+    "type": "smith",
+    "level": 24,
+    "xp": 75,
+    "bars": {
+      "iron_bar": 3
+    },
+    "output": {
+      "item": "iron_2h_sword",
+      "qty": 1
+    },
+    "name": "Iron 2h sword"
+  },
+  {
+    "type": "smith",
+    "level": 33,
+    "xp": 125,
+    "bars": {
+      "iron_bar": 5
+    },
+    "output": {
+      "item": "iron_platebody",
+      "qty": 1
+    },
+    "name": "Iron platebody"
+  },
+  {
+    "type": "smith",
+    "level": 31,
+    "xp": 37.5,
+    "bars": {
+      "steel_bar": 1
+    },
+    "output": {
+      "item": "steel_dagger",
+      "qty": 1
+    },
+    "name": "Steel dagger"
+  },
+  {
+    "type": "smith",
+    "level": 34,
+    "xp": 37.5,
+    "bars": {
+      "steel_bar": 1
+    },
+    "output": {
+      "item": "steel_sword",
+      "qty": 1
+    },
+    "name": "Steel sword"
+  },
+  {
+    "type": "smith",
+    "level": 33,
+    "xp": 37.5,
+    "bars": {
+      "steel_bar": 1
+    },
+    "output": {
+      "item": "steel_med_helm",
+      "qty": 1
+    },
+    "name": "Steel med helm"
+  },
+  {
+    "type": "smith",
+    "level": 35,
+    "xp": 75,
+    "bars": {
+      "steel_bar": 2
+    },
+    "output": {
+      "item": "steel_scimitar",
+      "qty": 1
+    },
+    "name": "Steel scimitar"
+  },
+  {
+    "type": "smith",
+    "level": 37,
+    "xp": 75,
+    "bars": {
+      "steel_bar": 2
+    },
+    "output": {
+      "item": "steel_full_helm",
+      "qty": 1
+    },
+    "name": "Steel full helm"
+  },
+  {
+    "type": "smith",
+    "level": 36,
+    "xp": 112.5,
+    "bars": {
+      "steel_bar": 3
+    },
+    "output": {
+      "item": "steel_platelegs",
+      "qty": 1
+    },
+    "name": "Steel platelegs"
+  },
+  {
+    "type": "smith",
+    "level": 42,
+    "xp": 112.5,
+    "bars": {
+      "steel_bar": 3
+    },
+    "output": {
+      "item": "steel_kiteshield",
+      "qty": 1
+    },
+    "name": "Steel kiteshield"
+  },
+  {
+    "type": "smith",
+    "level": 41,
+    "xp": 112.5,
+    "bars": {
+      "steel_bar": 3
+    },
+    "output": {
+      "item": "steel_chainbody",
+      "qty": 1
+    },
+    "name": "Steel chainbody"
+  },
+  {
+    "type": "smith",
+    "level": 39,
+    "xp": 112.5,
+    "bars": {
+      "steel_bar": 3
+    },
+    "output": {
+      "item": "steel_2h_sword",
+      "qty": 1
+    },
+    "name": "Steel 2h sword"
+  },
+  {
+    "type": "smith",
+    "level": 48,
+    "xp": 187.5,
+    "bars": {
+      "steel_bar": 5
+    },
+    "output": {
+      "item": "steel_platebody",
+      "qty": 1
+    },
+    "name": "Steel platebody"
+  },
+  {
+    "type": "smith",
+    "level": 5,
+    "xp": 12.5,
+    "bars": {
+      "bronze_bar": 1
+    },
+    "output": {
+      "item": "bronze_arrowheads",
+      "qty": 15
+    },
+    "name": "Bronze arrowheads"
+  },
+  {
+    "type": "smith",
+    "level": 20,
+    "xp": 25,
+    "bars": {
+      "iron_bar": 1
+    },
+    "output": {
+      "item": "iron_arrowheads",
+      "qty": 15
+    },
+    "name": "Iron arrowheads"
+  },
+  {
+    "type": "smith",
+    "level": 35,
+    "xp": 37.5,
+    "bars": {
+      "steel_bar": 1
+    },
+    "output": {
+      "item": "steel_arrowheads",
+      "qty": 15
+    },
+    "name": "Steel arrowheads"
+  },
+  {
+    "type": "cook",
+    "level": 1,
+    "xp": 30,
+    "input": "raw_shrimps",
+    "output": "shrimps",
+    "burnt": "burnt_shrimp",
+    "burnLow": 128,
+    "burnHigh": 38,
+    "name": "Shrimps"
+  },
+  {
+    "type": "cook",
+    "level": 1,
+    "xp": 30,
+    "input": "raw_chicken",
+    "output": "cooked_chicken",
+    "burnt": "burnt_fish",
+    "burnLow": 128,
+    "burnHigh": 30,
+    "name": "Cooked chicken"
+  },
+  {
+    "type": "cook",
+    "level": 1,
+    "xp": 40,
+    "input": "raw_sardine",
+    "output": "sardine",
+    "burnt": "burnt_fish",
+    "burnLow": 118,
+    "burnHigh": 32,
+    "name": "Sardine"
+  },
+  {
+    "type": "cook",
+    "level": 15,
+    "xp": 70,
+    "input": "raw_trout",
+    "output": "trout",
+    "burnt": "burnt_fish",
+    "burnLow": 108,
+    "burnHigh": 28,
+    "name": "Trout"
+  },
+  {
+    "type": "cook",
+    "level": 25,
+    "xp": 90,
+    "input": "raw_salmon",
+    "output": "salmon",
+    "burnt": "burnt_fish",
+    "burnLow": 98,
+    "burnHigh": 20,
+    "name": "Salmon"
+  },
+  {
+    "type": "craft",
+    "level": 1,
+    "xp": 13.75,
+    "tool": "needle",
+    "consume": {
+      "thread": 1
+    },
+    "inputs": {
+      "leather": 1
+    },
+    "output": {
+      "item": "leather_gloves",
+      "qty": 1
+    },
+    "name": "Leather gloves"
+  },
+  {
+    "type": "craft",
+    "level": 7,
+    "xp": 16.25,
+    "tool": "needle",
+    "consume": {
+      "thread": 1
+    },
+    "inputs": {
+      "leather": 1
+    },
+    "output": {
+      "item": "leather_boots",
+      "qty": 1
+    },
+    "name": "Leather boots"
+  },
+  {
+    "type": "craft",
+    "level": 9,
+    "xp": 18.5,
+    "tool": "needle",
+    "consume": {
+      "thread": 1
+    },
+    "inputs": {
+      "leather": 1
+    },
+    "output": {
+      "item": "leather_cowl",
+      "qty": 1
+    },
+    "name": "Leather cowl"
+  },
+  {
+    "type": "craft",
+    "level": 11,
+    "xp": 27,
+    "tool": "needle",
+    "consume": {
+      "thread": 1
+    },
+    "inputs": {
+      "leather": 1
+    },
+    "output": {
+      "item": "leather_chaps",
+      "qty": 1
+    },
+    "name": "Leather chaps"
+  },
+  {
+    "type": "craft",
+    "level": 14,
+    "xp": 25,
+    "tool": "needle",
+    "consume": {
+      "thread": 1
+    },
+    "inputs": {
+      "leather": 1
+    },
+    "output": {
+      "item": "leather_body",
+      "qty": 1
+    },
+    "name": "Leather body"
+  },
+  {
+    "type": "fletch",
+    "level": 1,
+    "xp": 5,
+    "tool": "knife",
+    "inputs": {
+      "logs": 1
+    },
+    "output": {
+      "item": "arrow_shafts",
+      "qty": 15
+    },
+    "name": "Arrow shafts x15"
+  },
+  {
+    "type": "fletch",
+    "level": 5,
+    "xp": 5,
+    "tool": "knife",
+    "inputs": {
+      "logs": 1
+    },
+    "output": {
+      "item": "shortbow_u",
+      "qty": 1
+    },
+    "name": "Shortbow (u)"
+  },
+  {
+    "type": "fletch",
+    "level": 10,
+    "xp": 10,
+    "tool": "knife",
+    "inputs": {
+      "oak_logs": 1
+    },
+    "output": {
+      "item": "longbow_u",
+      "qty": 1
+    },
+    "name": "Longbow (u)"
+  },
+  {
+    "type": "fletch",
+    "level": 5,
+    "xp": 5,
+    "inputs": {
+      "shortbow_u": 1,
+      "bowstring": 1
+    },
+    "output": {
+      "item": "shortbow",
+      "qty": 1
+    },
+    "name": "Shortbow"
+  },
+  {
+    "type": "fletch",
+    "level": 10,
+    "xp": 10,
+    "inputs": {
+      "longbow_u": 1,
+      "bowstring": 1
+    },
+    "output": {
+      "item": "longbow",
+      "qty": 1
+    },
+    "name": "Longbow"
+  },
+  {
+    "type": "fletch",
+    "level": 1,
+    "xp": 15,
+    "inputs": {
+      "arrow_shafts": 15,
+      "feather": 15
+    },
+    "output": {
+      "item": "headless_arrow",
+      "qty": 15
+    },
+    "name": "Headless arrow x15"
+  },
+  {
+    "type": "fletch",
+    "level": 1,
+    "xp": 19.5,
+    "inputs": {
+      "headless_arrow": 15,
+      "bronze_arrowheads": 15
+    },
+    "output": {
+      "item": "bronze_arrow",
+      "qty": 15
+    },
+    "name": "Bronze arrow x15"
+  },
+  {
+    "type": "fletch",
+    "level": 15,
+    "xp": 37.5,
+    "inputs": {
+      "headless_arrow": 15,
+      "iron_arrowheads": 15
+    },
+    "output": {
+      "item": "iron_arrow",
+      "qty": 15
+    },
+    "name": "Iron arrow x15"
+  },
+  {
+    "type": "fletch",
+    "level": 30,
+    "xp": 75,
+    "inputs": {
+      "headless_arrow": 15,
+      "steel_arrowheads": 15
+    },
+    "output": {
+      "item": "steel_arrow",
+      "qty": 15
+    },
+    "name": "Steel arrow x15"
+  },
+  {
+    "type": "rune",
+    "level": 1,
+    "xp": 5,
+    "input": "rune_essence",
+    "output": "air_rune",
+    "multiEvery": 11,
+    "name": "Air rune"
+  },
+  {
+    "type": "rune",
+    "level": 2,
+    "xp": 5.5,
+    "input": "rune_essence",
+    "output": "mind_rune",
+    "name": "Mind rune"
+  },
+  {
+    "type": "rune",
+    "level": 5,
+    "xp": 6,
+    "input": "rune_essence",
+    "output": "water_rune",
+    "name": "Water rune"
+  },
+  {
+    "type": "rune",
+    "level": 9,
+    "xp": 6.5,
+    "input": "rune_essence",
+    "output": "earth_rune",
+    "name": "Earth rune"
+  },
+  {
+    "type": "rune",
+    "level": 14,
+    "xp": 7,
+    "input": "rune_essence",
+    "output": "fire_rune",
+    "name": "Fire rune"
+  },
+  {
+    "type": "rune",
+    "level": 35,
+    "xp": 8.5,
+    "input": "rune_essence",
+    "output": "chaos_rune",
+    "name": "Chaos rune"
+  },
+  {
+    "type": "fire",
+    "level": 1,
+    "xp": 40,
+    "input": "logs",
+    "name": "Logs"
+  },
+  {
+    "type": "fire",
+    "level": 15,
+    "xp": 60,
+    "input": "oak_logs",
+    "name": "Oak logs"
+  },
+  {
+    "type": "fire",
+    "level": 30,
+    "xp": 90,
+    "input": "willow_logs",
+    "name": "Willow logs"
+  }
+]

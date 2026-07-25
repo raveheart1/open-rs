@@ -1,0 +1,3886 @@
+{
+  "bronze_dagger": {
+    "name": "Bronze dagger",
+    "examine": "A dull bronze dagger with a wickedly sharp point.",
+    "value": 10,
+    "icon": {
+      "shape": "dagger",
+      "c1": "#b0793a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 4,
+        "aslash": 2,
+        "acrush": -4,
+        "strength": 3,
+        "speed": 3
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "stab",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "bronze_sword": {
+    "name": "Bronze sword",
+    "examine": "A dull bronze sword, straight and true.",
+    "value": 26,
+    "icon": {
+      "shape": "sword",
+      "c1": "#b0793a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 4,
+        "aslash": 3,
+        "acrush": -2,
+        "strength": 5,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "bronze_scimitar": {
+    "name": "Bronze scimitar",
+    "examine": "A curved bronze scimitar, dull and quick in the hand.",
+    "value": 32,
+    "icon": {
+      "shape": "scimitar",
+      "c1": "#b0793a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 1,
+        "aslash": 5,
+        "acrush": 0,
+        "strength": 5,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Controlled",
+          "atkType": "stab",
+          "xpMode": "shared"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "bronze_2h_sword": {
+    "name": "Bronze 2h sword",
+    "examine": "A massive bronze two-handed sword, dull and heavy.",
+    "value": 80,
+    "icon": {
+      "shape": "2h",
+      "c1": "#b0793a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 8,
+        "acrush": -4,
+        "strength": 9,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ],
+      "twoHanded": true
+    }
+  },
+  "bronze_axe": {
+    "name": "Bronze axe",
+    "examine": "A dull bronze axe, fit for felling trees and foes alike.",
+    "value": 16,
+    "icon": {
+      "shape": "axe",
+      "c1": "#b0793a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#b0793a",
+    "tool": {
+      "kind": "axe",
+      "tier": 1
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 5,
+        "acrush": -2,
+        "strength": 7,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "bronze_pickaxe": {
+    "name": "Bronze pickaxe",
+    "examine": "A dull bronze pickaxe with a stout wooden haft.",
+    "value": 16,
+    "icon": {
+      "shape": "pick",
+      "c1": "#b0793a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#b0793a",
+    "tool": {
+      "kind": "pickaxe",
+      "tier": 1
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 4,
+        "aslash": -2,
+        "acrush": 3,
+        "strength": 5,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "bronze_med_helm": {
+    "name": "Bronze med helm",
+    "examine": "A dull bronze medium helm. Light on the neck.",
+    "value": 24,
+    "icon": {
+      "shape": "medhelm",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 3,
+        "dslash": 4,
+        "dcrush": 2,
+        "dmagic": -1,
+        "drange": 3
+      },
+      "styles": []
+    }
+  },
+  "bronze_full_helm": {
+    "name": "Bronze full helm",
+    "examine": "A dull bronze full helm with a narrow visor slit.",
+    "value": 44,
+    "icon": {
+      "shape": "helmet",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 4,
+        "dslash": 5,
+        "dcrush": 3,
+        "dmagic": -1,
+        "drange": 4
+      },
+      "styles": []
+    }
+  },
+  "bronze_chainbody": {
+    "name": "Bronze chainbody",
+    "examine": "Interlocking bronze rings, dull, form this chainbody.",
+    "value": 60,
+    "icon": {
+      "shape": "chain",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 7,
+        "dslash": 9,
+        "dcrush": 11,
+        "dmagic": -3,
+        "drange": 9
+      },
+      "styles": []
+    }
+  },
+  "bronze_platebody": {
+    "name": "Bronze platebody",
+    "examine": "A dull bronze platebody, solid across the chest.",
+    "value": 160,
+    "icon": {
+      "shape": "body",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 15,
+        "dslash": 14,
+        "dcrush": 10,
+        "dmagic": -6,
+        "drange": 14
+      },
+      "styles": []
+    }
+  },
+  "bronze_platelegs": {
+    "name": "Bronze platelegs",
+    "examine": "Dull bronze platelegs, heavy but reliable.",
+    "value": 80,
+    "icon": {
+      "shape": "legs",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 8,
+        "dslash": 7,
+        "dcrush": 6,
+        "dmagic": -4,
+        "drange": 7
+      },
+      "styles": []
+    }
+  },
+  "bronze_kiteshield": {
+    "name": "Bronze kiteshield",
+    "examine": "A dull bronze kiteshield, broad as a barn door.",
+    "value": 68,
+    "icon": {
+      "shape": "kite",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#b0793a",
+    "equip": {
+      "slot": "shield",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 5,
+        "dslash": 7,
+        "dcrush": 6,
+        "dmagic": -1,
+        "drange": 6
+      },
+      "styles": []
+    }
+  },
+  "bronze_arrow": {
+    "name": "Bronze arrow",
+    "examine": "Arrows with dull bronze heads.",
+    "value": 2,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#b0793a",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "ammo",
+      "bonuses": {
+        "rstr": 7
+      },
+      "styles": []
+    }
+  },
+  "bronze_arrowheads": {
+    "name": "Bronze arrowheads",
+    "examine": "Freshly smithed bronze arrowheads.",
+    "value": 1,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#b0793a",
+      "c2": "#3a3a3a"
+    }
+  },
+  "iron_dagger": {
+    "name": "Iron dagger",
+    "examine": "A plain iron dagger with a wickedly sharp point.",
+    "value": 35,
+    "icon": {
+      "shape": "dagger",
+      "c1": "#c8c8c8",
+      "c2": "#5a4a2a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 5,
+        "aslash": 3,
+        "acrush": -4,
+        "strength": 3,
+        "speed": 3
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "stab",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "iron_sword": {
+    "name": "Iron sword",
+    "examine": "A plain iron sword, straight and true.",
+    "value": 91,
+    "icon": {
+      "shape": "sword",
+      "c1": "#c8c8c8",
+      "c2": "#5a4a2a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 6,
+        "aslash": 4,
+        "acrush": -2,
+        "strength": 7,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "iron_scimitar": {
+    "name": "Iron scimitar",
+    "examine": "A curved iron scimitar, plain and quick in the hand.",
+    "value": 112,
+    "icon": {
+      "shape": "scimitar",
+      "c1": "#c8c8c8",
+      "c2": "#5a4a2a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 2,
+        "aslash": 9,
+        "acrush": 0,
+        "strength": 9,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Controlled",
+          "atkType": "stab",
+          "xpMode": "shared"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "iron_2h_sword": {
+    "name": "Iron 2h sword",
+    "examine": "A massive iron two-handed sword, plain and heavy.",
+    "value": 280,
+    "icon": {
+      "shape": "2h",
+      "c1": "#c8c8c8",
+      "c2": "#5a4a2a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 12,
+        "acrush": -4,
+        "strength": 14,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ],
+      "twoHanded": true
+    }
+  },
+  "iron_axe": {
+    "name": "Iron axe",
+    "examine": "A plain iron axe, fit for felling trees and foes alike.",
+    "value": 56,
+    "icon": {
+      "shape": "axe",
+      "c1": "#c8c8c8",
+      "c2": "#7a5a3a"
+    },
+    "color": "#c8c8c8",
+    "tool": {
+      "kind": "axe",
+      "tier": 2
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 7,
+        "acrush": -1,
+        "strength": 9,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "iron_pickaxe": {
+    "name": "Iron pickaxe",
+    "examine": "A plain iron pickaxe with a stout wooden haft.",
+    "value": 56,
+    "icon": {
+      "shape": "pick",
+      "c1": "#c8c8c8",
+      "c2": "#7a5a3a"
+    },
+    "color": "#c8c8c8",
+    "tool": {
+      "kind": "pickaxe",
+      "tier": 2
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 1
+      },
+      "bonuses": {
+        "astab": 5,
+        "aslash": -2,
+        "acrush": 5,
+        "strength": 7,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "iron_med_helm": {
+    "name": "Iron med helm",
+    "examine": "A plain iron medium helm. Light on the neck.",
+    "value": 84,
+    "icon": {
+      "shape": "medhelm",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 4,
+        "dslash": 5,
+        "dcrush": 3,
+        "dmagic": -1,
+        "drange": 4
+      },
+      "styles": []
+    }
+  },
+  "iron_full_helm": {
+    "name": "Iron full helm",
+    "examine": "A plain iron full helm with a narrow visor slit.",
+    "value": 154,
+    "icon": {
+      "shape": "helmet",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 6,
+        "dslash": 7,
+        "dcrush": 5,
+        "dmagic": -3,
+        "drange": 6
+      },
+      "styles": []
+    }
+  },
+  "iron_chainbody": {
+    "name": "Iron chainbody",
+    "examine": "Interlocking iron rings, plain, form this chainbody.",
+    "value": 210,
+    "icon": {
+      "shape": "chain",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 10,
+        "dslash": 13,
+        "dcrush": 16,
+        "dmagic": -3,
+        "drange": 12
+      },
+      "styles": []
+    }
+  },
+  "iron_platebody": {
+    "name": "Iron platebody",
+    "examine": "A plain iron platebody, solid across the chest.",
+    "value": 560,
+    "icon": {
+      "shape": "body",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 21,
+        "dslash": 20,
+        "dcrush": 12,
+        "dmagic": -6,
+        "drange": 20
+      },
+      "styles": []
+    }
+  },
+  "iron_platelegs": {
+    "name": "Iron platelegs",
+    "examine": "Plain iron platelegs, heavy but reliable.",
+    "value": 280,
+    "icon": {
+      "shape": "legs",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 11,
+        "dslash": 10,
+        "dcrush": 10,
+        "dmagic": -4,
+        "drange": 10
+      },
+      "styles": []
+    }
+  },
+  "iron_kiteshield": {
+    "name": "Iron kiteshield",
+    "examine": "A plain iron kiteshield, broad as a barn door.",
+    "value": 238,
+    "icon": {
+      "shape": "kite",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    },
+    "color": "#c8c8c8",
+    "equip": {
+      "slot": "shield",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 8,
+        "dslash": 10,
+        "dcrush": 9,
+        "dmagic": -1,
+        "drange": 9
+      },
+      "styles": []
+    }
+  },
+  "iron_arrow": {
+    "name": "Iron arrow",
+    "examine": "Arrows with plain iron heads.",
+    "value": 4,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#c8c8c8",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "ammo",
+      "bonuses": {
+        "rstr": 10
+      },
+      "styles": []
+    }
+  },
+  "iron_arrowheads": {
+    "name": "Iron arrowheads",
+    "examine": "Freshly smithed iron arrowheads.",
+    "value": 3,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#c8c8c8",
+      "c2": "#3a3a3a"
+    }
+  },
+  "steel_dagger": {
+    "name": "Steel dagger",
+    "examine": "A polished steel dagger with a wickedly sharp point.",
+    "value": 125,
+    "icon": {
+      "shape": "dagger",
+      "c1": "#8a8a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 5
+      },
+      "bonuses": {
+        "astab": 8,
+        "aslash": 4,
+        "acrush": -4,
+        "strength": 7,
+        "speed": 3
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "stab",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "steel_sword": {
+    "name": "Steel sword",
+    "examine": "A polished steel sword, straight and true.",
+    "value": 325,
+    "icon": {
+      "shape": "sword",
+      "c1": "#8a8a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 5
+      },
+      "bonuses": {
+        "astab": 11,
+        "aslash": 6,
+        "acrush": -2,
+        "strength": 12,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "steel_scimitar": {
+    "name": "Steel scimitar",
+    "examine": "A curved steel scimitar, polished and quick in the hand.",
+    "value": 400,
+    "icon": {
+      "shape": "scimitar",
+      "c1": "#8a8a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 5
+      },
+      "bonuses": {
+        "astab": 3,
+        "aslash": 14,
+        "acrush": 0,
+        "strength": 15,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Controlled",
+          "atkType": "stab",
+          "xpMode": "shared"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "steel_2h_sword": {
+    "name": "Steel 2h sword",
+    "examine": "A massive steel two-handed sword, polished and heavy.",
+    "value": 1000,
+    "icon": {
+      "shape": "2h",
+      "c1": "#8a8a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 5
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 21,
+        "acrush": -4,
+        "strength": 22,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ],
+      "twoHanded": true
+    }
+  },
+  "steel_axe": {
+    "name": "Steel axe",
+    "examine": "A polished steel axe, fit for felling trees and foes alike.",
+    "value": 200,
+    "icon": {
+      "shape": "axe",
+      "c1": "#8a8a9a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#8a8a9a",
+    "tool": {
+      "kind": "axe",
+      "tier": 3
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 5
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 12,
+        "acrush": 0,
+        "strength": 13,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "steel_pickaxe": {
+    "name": "Steel pickaxe",
+    "examine": "A polished steel pickaxe with a stout wooden haft.",
+    "value": 200,
+    "icon": {
+      "shape": "pick",
+      "c1": "#8a8a9a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#8a8a9a",
+    "tool": {
+      "kind": "pickaxe",
+      "tier": 3
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 5
+      },
+      "bonuses": {
+        "astab": 9,
+        "aslash": -2,
+        "acrush": 7,
+        "strength": 12,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "steel_med_helm": {
+    "name": "Steel med helm",
+    "examine": "A polished steel medium helm. Light on the neck.",
+    "value": 300,
+    "icon": {
+      "shape": "medhelm",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 5
+      },
+      "bonuses": {
+        "dstab": 7,
+        "dslash": 8,
+        "dcrush": 6,
+        "dmagic": -1,
+        "drange": 7
+      },
+      "styles": []
+    }
+  },
+  "steel_full_helm": {
+    "name": "Steel full helm",
+    "examine": "A polished steel full helm with a narrow visor slit.",
+    "value": 550,
+    "icon": {
+      "shape": "helmet",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 5
+      },
+      "bonuses": {
+        "dstab": 9,
+        "dslash": 10,
+        "dcrush": 7,
+        "dmagic": -6,
+        "drange": 9
+      },
+      "styles": []
+    }
+  },
+  "steel_chainbody": {
+    "name": "Steel chainbody",
+    "examine": "Interlocking steel rings, polished, form this chainbody.",
+    "value": 750,
+    "icon": {
+      "shape": "chain",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 5
+      },
+      "bonuses": {
+        "dstab": 17,
+        "dslash": 20,
+        "dcrush": 24,
+        "dmagic": -3,
+        "drange": 19
+      },
+      "styles": []
+    }
+  },
+  "steel_platebody": {
+    "name": "Steel platebody",
+    "examine": "A polished steel platebody, solid across the chest.",
+    "value": 2000,
+    "icon": {
+      "shape": "body",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 5
+      },
+      "bonuses": {
+        "dstab": 32,
+        "dslash": 31,
+        "dcrush": 24,
+        "dmagic": -6,
+        "drange": 31
+      },
+      "styles": []
+    }
+  },
+  "steel_platelegs": {
+    "name": "Steel platelegs",
+    "examine": "Polished steel platelegs, heavy but reliable.",
+    "value": 1000,
+    "icon": {
+      "shape": "legs",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 5
+      },
+      "bonuses": {
+        "dstab": 17,
+        "dslash": 16,
+        "dcrush": 15,
+        "dmagic": -4,
+        "drange": 16
+      },
+      "styles": []
+    }
+  },
+  "steel_kiteshield": {
+    "name": "Steel kiteshield",
+    "examine": "A polished steel kiteshield, broad as a barn door.",
+    "value": 850,
+    "icon": {
+      "shape": "kite",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#8a8a9a",
+    "equip": {
+      "slot": "shield",
+      "req": {
+        "defence": 5
+      },
+      "bonuses": {
+        "dstab": 13,
+        "dslash": 15,
+        "dcrush": 14,
+        "dmagic": -1,
+        "drange": 14
+      },
+      "styles": []
+    }
+  },
+  "steel_arrow": {
+    "name": "Steel arrow",
+    "examine": "Arrows with polished steel heads.",
+    "value": 7,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#8a8a9a",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "ammo",
+      "bonuses": {
+        "rstr": 16
+      },
+      "styles": []
+    }
+  },
+  "steel_arrowheads": {
+    "name": "Steel arrowheads",
+    "examine": "Freshly smithed steel arrowheads.",
+    "value": 5,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#8a8a9a",
+      "c2": "#3a3a3a"
+    }
+  },
+  "mithril_dagger": {
+    "name": "Mithril dagger",
+    "examine": "A blue-tinged mithril dagger with a wickedly sharp point.",
+    "value": 325,
+    "icon": {
+      "shape": "dagger",
+      "c1": "#5a6a8a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 20
+      },
+      "bonuses": {
+        "astab": 11,
+        "aslash": 5,
+        "acrush": -4,
+        "strength": 10,
+        "speed": 3
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "stab",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "mithril_sword": {
+    "name": "Mithril sword",
+    "examine": "A blue-tinged mithril sword, straight and true.",
+    "value": 845,
+    "icon": {
+      "shape": "sword",
+      "c1": "#5a6a8a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 20
+      },
+      "bonuses": {
+        "astab": 15,
+        "aslash": 9,
+        "acrush": -2,
+        "strength": 16,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "mithril_scimitar": {
+    "name": "Mithril scimitar",
+    "examine": "A curved mithril scimitar, blue-tinged and quick in the hand.",
+    "value": 1040,
+    "icon": {
+      "shape": "scimitar",
+      "c1": "#5a6a8a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 20
+      },
+      "bonuses": {
+        "astab": 4,
+        "aslash": 20,
+        "acrush": 0,
+        "strength": 20,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Controlled",
+          "atkType": "stab",
+          "xpMode": "shared"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "mithril_2h_sword": {
+    "name": "Mithril 2h sword",
+    "examine": "A massive mithril two-handed sword, blue-tinged and heavy.",
+    "value": 2600,
+    "icon": {
+      "shape": "2h",
+      "c1": "#5a6a8a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 20
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 30,
+        "acrush": -4,
+        "strength": 31,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ],
+      "twoHanded": true
+    }
+  },
+  "mithril_axe": {
+    "name": "Mithril axe",
+    "examine": "A blue-tinged mithril axe, fit for felling trees and foes alike.",
+    "value": 520,
+    "icon": {
+      "shape": "axe",
+      "c1": "#5a6a8a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#5a6a8a",
+    "tool": {
+      "kind": "axe",
+      "tier": 4
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 20
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 17,
+        "acrush": 1,
+        "strength": 18,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "mithril_pickaxe": {
+    "name": "Mithril pickaxe",
+    "examine": "A blue-tinged mithril pickaxe with a stout wooden haft.",
+    "value": 520,
+    "icon": {
+      "shape": "pick",
+      "c1": "#5a6a8a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#5a6a8a",
+    "tool": {
+      "kind": "pickaxe",
+      "tier": 4
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 20
+      },
+      "bonuses": {
+        "astab": 12,
+        "aslash": -2,
+        "acrush": 10,
+        "strength": 13,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "mithril_med_helm": {
+    "name": "Mithril med helm",
+    "examine": "A blue-tinged mithril medium helm. Light on the neck.",
+    "value": 780,
+    "icon": {
+      "shape": "medhelm",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 20
+      },
+      "bonuses": {
+        "dstab": 10,
+        "dslash": 11,
+        "dcrush": 9,
+        "dmagic": -1,
+        "drange": 10
+      },
+      "styles": []
+    }
+  },
+  "mithril_full_helm": {
+    "name": "Mithril full helm",
+    "examine": "A blue-tinged mithril full helm with a narrow visor slit.",
+    "value": 1430,
+    "icon": {
+      "shape": "helmet",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 20
+      },
+      "bonuses": {
+        "dstab": 13,
+        "dslash": 14,
+        "dcrush": 11,
+        "dmagic": -6,
+        "drange": 13
+      },
+      "styles": []
+    }
+  },
+  "mithril_chainbody": {
+    "name": "Mithril chainbody",
+    "examine": "Interlocking mithril rings, blue-tinged, form this chainbody.",
+    "value": 1950,
+    "icon": {
+      "shape": "chain",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 20
+      },
+      "bonuses": {
+        "dstab": 24,
+        "dslash": 28,
+        "dcrush": 34,
+        "dmagic": -3,
+        "drange": 27
+      },
+      "styles": []
+    }
+  },
+  "mithril_platebody": {
+    "name": "Mithril platebody",
+    "examine": "A blue-tinged mithril platebody, solid across the chest.",
+    "value": 5200,
+    "icon": {
+      "shape": "body",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 20
+      },
+      "bonuses": {
+        "dstab": 46,
+        "dslash": 44,
+        "dcrush": 38,
+        "dmagic": -6,
+        "drange": 44
+      },
+      "styles": []
+    }
+  },
+  "mithril_platelegs": {
+    "name": "Mithril platelegs",
+    "examine": "Blue-tinged mithril platelegs, heavy but reliable.",
+    "value": 2600,
+    "icon": {
+      "shape": "legs",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 20
+      },
+      "bonuses": {
+        "dstab": 24,
+        "dslash": 22,
+        "dcrush": 20,
+        "dmagic": -4,
+        "drange": 22
+      },
+      "styles": []
+    }
+  },
+  "mithril_kiteshield": {
+    "name": "Mithril kiteshield",
+    "examine": "A blue-tinged mithril kiteshield, broad as a barn door.",
+    "value": 2210,
+    "icon": {
+      "shape": "kite",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a6a8a",
+    "equip": {
+      "slot": "shield",
+      "req": {
+        "defence": 20
+      },
+      "bonuses": {
+        "dstab": 18,
+        "dslash": 20,
+        "dcrush": 19,
+        "dmagic": -1,
+        "drange": 19
+      },
+      "styles": []
+    }
+  },
+  "mithril_arrow": {
+    "name": "Mithril arrow",
+    "examine": "Arrows with blue-tinged mithril heads.",
+    "value": 12,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#5a6a8a",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "ammo",
+      "bonuses": {
+        "rstr": 22
+      },
+      "styles": []
+    }
+  },
+  "mithril_arrowheads": {
+    "name": "Mithril arrowheads",
+    "examine": "Freshly smithed mithril arrowheads.",
+    "value": 9,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#5a6a8a",
+      "c2": "#3a3a3a"
+    }
+  },
+  "adamant_dagger": {
+    "name": "Adamant dagger",
+    "examine": "A green-tinged adamant dagger with a wickedly sharp point.",
+    "value": 800,
+    "icon": {
+      "shape": "dagger",
+      "c1": "#4a7a4a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 30
+      },
+      "bonuses": {
+        "astab": 15,
+        "aslash": 8,
+        "acrush": -4,
+        "strength": 15,
+        "speed": 3
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "stab",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "adamant_sword": {
+    "name": "Adamant sword",
+    "examine": "A green-tinged adamant sword, straight and true.",
+    "value": 2080,
+    "icon": {
+      "shape": "sword",
+      "c1": "#4a7a4a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 30
+      },
+      "bonuses": {
+        "astab": 20,
+        "aslash": 15,
+        "acrush": -2,
+        "strength": 25,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "adamant_scimitar": {
+    "name": "Adamant scimitar",
+    "examine": "A curved adamant scimitar, green-tinged and quick in the hand.",
+    "value": 2560,
+    "icon": {
+      "shape": "scimitar",
+      "c1": "#4a7a4a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 30
+      },
+      "bonuses": {
+        "astab": 5,
+        "aslash": 29,
+        "acrush": 0,
+        "strength": 31,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Controlled",
+          "atkType": "stab",
+          "xpMode": "shared"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "adamant_2h_sword": {
+    "name": "Adamant 2h sword",
+    "examine": "A massive adamant two-handed sword, green-tinged and heavy.",
+    "value": 6400,
+    "icon": {
+      "shape": "2h",
+      "c1": "#4a7a4a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 30
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 43,
+        "acrush": -4,
+        "strength": 44,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ],
+      "twoHanded": true
+    }
+  },
+  "adamant_axe": {
+    "name": "Adamant axe",
+    "examine": "A green-tinged adamant axe, fit for felling trees and foes alike.",
+    "value": 1280,
+    "icon": {
+      "shape": "axe",
+      "c1": "#4a7a4a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#4a7a4a",
+    "tool": {
+      "kind": "axe",
+      "tier": 5
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 30
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 24,
+        "acrush": 2,
+        "strength": 29,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "adamant_pickaxe": {
+    "name": "Adamant pickaxe",
+    "examine": "A green-tinged adamant pickaxe with a stout wooden haft.",
+    "value": 1280,
+    "icon": {
+      "shape": "pick",
+      "c1": "#4a7a4a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#4a7a4a",
+    "tool": {
+      "kind": "pickaxe",
+      "tier": 5
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 30
+      },
+      "bonuses": {
+        "astab": 17,
+        "aslash": -2,
+        "acrush": 15,
+        "strength": 19,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "adamant_med_helm": {
+    "name": "Adamant med helm",
+    "examine": "A green-tinged adamant medium helm. Light on the neck.",
+    "value": 1920,
+    "icon": {
+      "shape": "medhelm",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 30
+      },
+      "bonuses": {
+        "dstab": 14,
+        "dslash": 15,
+        "dcrush": 13,
+        "dmagic": -1,
+        "drange": 14
+      },
+      "styles": []
+    }
+  },
+  "adamant_full_helm": {
+    "name": "Adamant full helm",
+    "examine": "A green-tinged adamant full helm with a narrow visor slit.",
+    "value": 3520,
+    "icon": {
+      "shape": "helmet",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 30
+      },
+      "bonuses": {
+        "dstab": 19,
+        "dslash": 21,
+        "dcrush": 16,
+        "dmagic": -6,
+        "drange": 19
+      },
+      "styles": []
+    }
+  },
+  "adamant_chainbody": {
+    "name": "Adamant chainbody",
+    "examine": "Interlocking adamant rings, green-tinged, form this chainbody.",
+    "value": 4800,
+    "icon": {
+      "shape": "chain",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 30
+      },
+      "bonuses": {
+        "dstab": 36,
+        "dslash": 41,
+        "dcrush": 49,
+        "dmagic": -3,
+        "drange": 39
+      },
+      "styles": []
+    }
+  },
+  "adamant_platebody": {
+    "name": "Adamant platebody",
+    "examine": "A green-tinged adamant platebody, solid across the chest.",
+    "value": 12800,
+    "icon": {
+      "shape": "body",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 30
+      },
+      "bonuses": {
+        "dstab": 65,
+        "dslash": 63,
+        "dcrush": 55,
+        "dmagic": -6,
+        "drange": 63
+      },
+      "styles": []
+    }
+  },
+  "adamant_platelegs": {
+    "name": "Adamant platelegs",
+    "examine": "Green-tinged adamant platelegs, heavy but reliable.",
+    "value": 6400,
+    "icon": {
+      "shape": "legs",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 30
+      },
+      "bonuses": {
+        "dstab": 33,
+        "dslash": 31,
+        "dcrush": 29,
+        "dmagic": -4,
+        "drange": 31
+      },
+      "styles": []
+    }
+  },
+  "adamant_kiteshield": {
+    "name": "Adamant kiteshield",
+    "examine": "A green-tinged adamant kiteshield, broad as a barn door.",
+    "value": 5440,
+    "icon": {
+      "shape": "kite",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#4a7a4a",
+    "equip": {
+      "slot": "shield",
+      "req": {
+        "defence": 30
+      },
+      "bonuses": {
+        "dstab": 27,
+        "dslash": 31,
+        "dcrush": 29,
+        "dmagic": -1,
+        "drange": 29
+      },
+      "styles": []
+    }
+  },
+  "adamant_arrow": {
+    "name": "Adamant arrow",
+    "examine": "Arrows with green-tinged adamant heads.",
+    "value": 20,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#4a7a4a",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "ammo",
+      "bonuses": {
+        "rstr": 31
+      },
+      "styles": []
+    }
+  },
+  "adamant_arrowheads": {
+    "name": "Adamant arrowheads",
+    "examine": "Freshly smithed adamant arrowheads.",
+    "value": 15,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#4a7a4a",
+      "c2": "#3a3a3a"
+    }
+  },
+  "rune_dagger": {
+    "name": "Rune dagger",
+    "examine": "A finely worked rune dagger with a wickedly sharp point.",
+    "value": 12800,
+    "icon": {
+      "shape": "dagger",
+      "c1": "#5a9a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 40
+      },
+      "bonuses": {
+        "astab": 25,
+        "aslash": 12,
+        "acrush": -4,
+        "strength": 20,
+        "speed": 3
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "stab",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "rune_sword": {
+    "name": "Rune sword",
+    "examine": "A finely worked rune sword, straight and true.",
+    "value": 20800,
+    "icon": {
+      "shape": "sword",
+      "c1": "#5a9a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 40
+      },
+      "bonuses": {
+        "astab": 38,
+        "aslash": 47,
+        "acrush": -2,
+        "strength": 49,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "rune_scimitar": {
+    "name": "Rune scimitar",
+    "examine": "A curved rune scimitar, finely worked and quick in the hand.",
+    "value": 25600,
+    "icon": {
+      "shape": "scimitar",
+      "c1": "#5a9a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 40
+      },
+      "bonuses": {
+        "astab": 7,
+        "aslash": 41,
+        "acrush": 0,
+        "strength": 44,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Controlled",
+          "atkType": "stab",
+          "xpMode": "shared"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "rune_2h_sword": {
+    "name": "Rune 2h sword",
+    "examine": "A massive rune two-handed sword, finely worked and heavy.",
+    "value": 64000,
+    "icon": {
+      "shape": "2h",
+      "c1": "#5a9a9a",
+      "c2": "#5a4a2a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 40
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 70,
+        "acrush": -4,
+        "strength": 80,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ],
+      "twoHanded": true
+    }
+  },
+  "rune_axe": {
+    "name": "Rune axe",
+    "examine": "A finely worked rune axe, fit for felling trees and foes alike.",
+    "value": 12800,
+    "icon": {
+      "shape": "axe",
+      "c1": "#5a9a9a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#5a9a9a",
+    "tool": {
+      "kind": "axe",
+      "tier": 6
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 40
+      },
+      "bonuses": {
+        "astab": 0,
+        "aslash": 38,
+        "acrush": 3,
+        "strength": 42,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "slash",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "slash",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "slash",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "rune_pickaxe": {
+    "name": "Rune pickaxe",
+    "examine": "A finely worked rune pickaxe with a stout wooden haft.",
+    "value": 12800,
+    "icon": {
+      "shape": "pick",
+      "c1": "#5a9a9a",
+      "c2": "#7a5a3a"
+    },
+    "color": "#5a9a9a",
+    "tool": {
+      "kind": "pickaxe",
+      "tier": 6
+    },
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "attack": 40
+      },
+      "bonuses": {
+        "astab": 26,
+        "aslash": -2,
+        "acrush": 24,
+        "strength": 29,
+        "speed": 5
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "stab",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "stab",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "rune_med_helm": {
+    "name": "Rune med helm",
+    "examine": "A finely worked rune medium helm. Light on the neck.",
+    "value": 19200,
+    "icon": {
+      "shape": "medhelm",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 40
+      },
+      "bonuses": {
+        "dstab": 22,
+        "dslash": 23,
+        "dcrush": 21,
+        "dmagic": -1,
+        "drange": 22
+      },
+      "styles": []
+    }
+  },
+  "rune_full_helm": {
+    "name": "Rune full helm",
+    "examine": "A finely worked rune full helm with a narrow visor slit.",
+    "value": 35200,
+    "icon": {
+      "shape": "helmet",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 40
+      },
+      "bonuses": {
+        "dstab": 30,
+        "dslash": 32,
+        "dcrush": 27,
+        "dmagic": -6,
+        "drange": 30
+      },
+      "styles": []
+    }
+  },
+  "rune_chainbody": {
+    "name": "Rune chainbody",
+    "examine": "Interlocking rune rings, finely worked, form this chainbody.",
+    "value": 50000,
+    "icon": {
+      "shape": "chain",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 40
+      },
+      "bonuses": {
+        "dstab": 63,
+        "dslash": 72,
+        "dcrush": 78,
+        "dmagic": -3,
+        "drange": 65
+      },
+      "styles": []
+    }
+  },
+  "rune_platebody": {
+    "name": "Rune platebody",
+    "examine": "A finely worked rune platebody, solid across the chest.",
+    "value": 65000,
+    "icon": {
+      "shape": "body",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 40
+      },
+      "bonuses": {
+        "dstab": 82,
+        "dslash": 80,
+        "dcrush": 72,
+        "dmagic": -6,
+        "drange": 80
+      },
+      "styles": []
+    }
+  },
+  "rune_platelegs": {
+    "name": "Rune platelegs",
+    "examine": "Finely worked rune platelegs, heavy but reliable.",
+    "value": 64000,
+    "icon": {
+      "shape": "legs",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 40
+      },
+      "bonuses": {
+        "dstab": 51,
+        "dslash": 49,
+        "dcrush": 47,
+        "dmagic": -4,
+        "drange": 49
+      },
+      "styles": []
+    }
+  },
+  "rune_kiteshield": {
+    "name": "Rune kiteshield",
+    "examine": "A finely worked rune kiteshield, broad as a barn door.",
+    "value": 54400,
+    "icon": {
+      "shape": "kite",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    },
+    "color": "#5a9a9a",
+    "equip": {
+      "slot": "shield",
+      "req": {
+        "defence": 40
+      },
+      "bonuses": {
+        "dstab": 44,
+        "dslash": 48,
+        "dcrush": 46,
+        "dmagic": -1,
+        "drange": 46
+      },
+      "styles": []
+    }
+  },
+  "rune_arrow": {
+    "name": "Rune arrow",
+    "examine": "Arrows with finely worked rune heads.",
+    "value": 40,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#5a9a9a",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "ammo",
+      "bonuses": {
+        "rstr": 49
+      },
+      "styles": []
+    }
+  },
+  "rune_arrowheads": {
+    "name": "Rune arrowheads",
+    "examine": "Freshly smithed rune arrowheads.",
+    "value": 25,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#5a9a9a",
+      "c2": "#3a3a3a"
+    }
+  },
+  "coins": {
+    "name": "Coins",
+    "examine": "Shiny gold coins. The root of all happiness.",
+    "value": 1,
+    "stackable": true,
+    "icon": {
+      "shape": "coin",
+      "c1": "#e8c840",
+      "c2": "#a88020"
+    }
+  },
+  "hammer": {
+    "name": "Hammer",
+    "examine": "Good for hitting things, mostly nails.",
+    "value": 13,
+    "icon": {
+      "shape": "tool",
+      "c1": "#8a8a8a",
+      "c2": "#6a4a2a"
+    },
+    "tool": {
+      "kind": "hammer"
+    }
+  },
+  "knife": {
+    "name": "Knife",
+    "examine": "A sharp little knife for whittling and craftwork.",
+    "value": 25,
+    "icon": {
+      "shape": "tool",
+      "c1": "#c0c0c0",
+      "c2": "#5a4a2a"
+    },
+    "tool": {
+      "kind": "knife"
+    }
+  },
+  "tinderbox": {
+    "name": "Tinderbox",
+    "examine": "Useful for lighting fires.",
+    "value": 1,
+    "icon": {
+      "shape": "tool",
+      "c1": "#6a5a4a",
+      "c2": "#e86a2a"
+    },
+    "tool": {
+      "kind": "tinderbox"
+    }
+  },
+  "needle": {
+    "name": "Needle",
+    "examine": "A sturdy needle, ready to sew.",
+    "value": 1,
+    "icon": {
+      "shape": "tool",
+      "c1": "#c0c0c0"
+    },
+    "tool": {
+      "kind": "needle"
+    }
+  },
+  "thread": {
+    "name": "Thread",
+    "examine": "A reel of tough grey thread.",
+    "value": 4,
+    "icon": {
+      "shape": "string",
+      "c1": "#e0d0b0"
+    }
+  },
+  "chisel": {
+    "name": "Chisel",
+    "examine": "A fine chisel for detailed work.",
+    "value": 14,
+    "icon": {
+      "shape": "tool",
+      "c1": "#9a9a9a",
+      "c2": "#6a4a2a"
+    },
+    "tool": {
+      "kind": "chisel"
+    }
+  },
+  "small_fishing_net": {
+    "name": "Small fishing net",
+    "examine": "A small net for catching little fish.",
+    "value": 40,
+    "icon": {
+      "shape": "tool",
+      "c1": "#b0a080",
+      "c2": "#7a6a4a"
+    },
+    "tool": {
+      "kind": "net"
+    }
+  },
+  "fishing_rod": {
+    "name": "Fishing rod",
+    "examine": "A simple rod. Bait it and wait.",
+    "value": 5,
+    "icon": {
+      "shape": "tool",
+      "c1": "#7a5a3a",
+      "c2": "#c0b090"
+    },
+    "tool": {
+      "kind": "rod"
+    }
+  },
+  "fly_fishing_rod": {
+    "name": "Fly fishing rod",
+    "examine": "A light rod with a feathered lure for river fish.",
+    "value": 5,
+    "icon": {
+      "shape": "tool",
+      "c1": "#7a5a3a",
+      "c2": "#e0e0e0"
+    },
+    "tool": {
+      "kind": "flyrod"
+    }
+  },
+  "fishing_bait": {
+    "name": "Fishing bait",
+    "examine": "Wriggly bait. Fish find it irresistible.",
+    "value": 3,
+    "icon": {
+      "shape": "food",
+      "c1": "#b07050"
+    },
+    "stackable": true
+  },
+  "shortbow": {
+    "name": "Shortbow",
+    "examine": "A shortbow, quick on the draw.",
+    "value": 50,
+    "icon": {
+      "shape": "bow",
+      "c1": "#7a5a3a",
+      "c2": "#d0c0a0"
+    },
+    "color": "#7a5a3a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "ranged": 1
+      },
+      "bonuses": {
+        "arange": 8,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "ranged",
+          "xpMode": "ranged"
+        },
+        {
+          "name": "Rapid",
+          "atkType": "ranged",
+          "xpMode": "ranged"
+        },
+        {
+          "name": "Longrange",
+          "atkType": "ranged",
+          "xpMode": "ranged"
+        }
+      ],
+      "twoHanded": true,
+      "ranged": true,
+      "ammoKinds": [
+        "arrow"
+      ]
+    }
+  },
+  "longbow": {
+    "name": "Longbow",
+    "examine": "A tall longbow with a long, steady pull.",
+    "value": 80,
+    "icon": {
+      "shape": "bow",
+      "c1": "#6a4a2a",
+      "c2": "#d0c0a0"
+    },
+    "color": "#6a4a2a",
+    "equip": {
+      "slot": "weapon",
+      "req": {
+        "ranged": 5
+      },
+      "bonuses": {
+        "arange": 8,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "ranged",
+          "xpMode": "ranged"
+        },
+        {
+          "name": "Rapid",
+          "atkType": "ranged",
+          "xpMode": "ranged"
+        },
+        {
+          "name": "Longrange",
+          "atkType": "ranged",
+          "xpMode": "ranged"
+        }
+      ],
+      "twoHanded": true,
+      "ranged": true,
+      "ammoKinds": [
+        "arrow"
+      ]
+    }
+  },
+  "arrow_shafts": {
+    "name": "Arrow shafts",
+    "examine": "Straight wooden shafts, ready for heads and feathers.",
+    "value": 1,
+    "stackable": true,
+    "icon": {
+      "shape": "shaft",
+      "c1": "#a08050"
+    }
+  },
+  "headless_arrow": {
+    "name": "Headless arrow",
+    "examine": "A flighted arrow missing its head.",
+    "value": 2,
+    "stackable": true,
+    "icon": {
+      "shape": "arrow",
+      "c1": "#a08050",
+      "c2": "#e8e8e0"
+    }
+  },
+  "feather": {
+    "name": "Feather",
+    "examine": "A plain feather, soft and light.",
+    "value": 2,
+    "stackable": true,
+    "icon": {
+      "shape": "feather",
+      "c1": "#e8e8e0"
+    }
+  },
+  "bowstring": {
+    "name": "Bowstring",
+    "examine": "A taut, waxed bowstring.",
+    "value": 10,
+    "stackable": true,
+    "icon": {
+      "shape": "string",
+      "c1": "#d0c0a0"
+    }
+  },
+  "shortbow_u": {
+    "name": "Shortbow (u)",
+    "examine": "An unstrung shortbow.",
+    "value": 23,
+    "icon": {
+      "shape": "bow",
+      "c1": "#8a6a4a"
+    }
+  },
+  "longbow_u": {
+    "name": "Longbow (u)",
+    "examine": "An unstrung longbow.",
+    "value": 64,
+    "icon": {
+      "shape": "bow",
+      "c1": "#7a5a3a"
+    }
+  },
+  "staff": {
+    "name": "Staff",
+    "examine": "A basic magical staff.",
+    "value": 15,
+    "icon": {
+      "shape": "staff",
+      "c1": "#7a5a3a",
+      "c2": "#b0a080"
+    },
+    "color": "#7a5a3a",
+    "equip": {
+      "slot": "weapon",
+      "bonuses": {
+        "acrush": 7,
+        "amagic": 4,
+        "dmagic": 2,
+        "strength": 3,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "crush",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ]
+    }
+  },
+  "staff_of_air": {
+    "name": "Staff of air",
+    "examine": "A staff humming with the power of air.",
+    "value": 1500,
+    "icon": {
+      "shape": "staff",
+      "c1": "#7a5a3a",
+      "c2": "#b0d8e8"
+    },
+    "color": "#b0d8e8",
+    "equip": {
+      "slot": "weapon",
+      "bonuses": {
+        "acrush": 7,
+        "amagic": 10,
+        "dmagic": 3,
+        "strength": 3,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "crush",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ],
+      "providesRune": "air_rune"
+    }
+  },
+  "staff_of_fire": {
+    "name": "Staff of fire",
+    "examine": "A staff crackling with the power of fire.",
+    "value": 1500,
+    "icon": {
+      "shape": "staff",
+      "c1": "#7a5a3a",
+      "c2": "#e86a2a"
+    },
+    "color": "#e86a2a",
+    "equip": {
+      "slot": "weapon",
+      "bonuses": {
+        "acrush": 7,
+        "amagic": 10,
+        "dmagic": 3,
+        "strength": 3,
+        "speed": 4
+      },
+      "styles": [
+        {
+          "name": "Accurate",
+          "atkType": "crush",
+          "xpMode": "attack"
+        },
+        {
+          "name": "Aggressive",
+          "atkType": "crush",
+          "xpMode": "strength"
+        },
+        {
+          "name": "Defensive",
+          "atkType": "crush",
+          "xpMode": "defence"
+        }
+      ],
+      "providesRune": "fire_rune"
+    }
+  },
+  "wizard_hat": {
+    "name": "Wizard hat",
+    "examine": "A pointy blue wizard hat.",
+    "value": 2,
+    "icon": {
+      "shape": "hat",
+      "c1": "#3a5aa0",
+      "c2": "#e8c840"
+    },
+    "equip": {
+      "slot": "head",
+      "bonuses": {
+        "amagic": 2,
+        "dmagic": 2
+      },
+      "styles": []
+    }
+  },
+  "wizard_robe_top": {
+    "name": "Wizard robe top",
+    "examine": "A blue robe top, slightly singed at the cuffs.",
+    "value": 15,
+    "icon": {
+      "shape": "robe",
+      "c1": "#3a5aa0",
+      "c2": "#2a4a80"
+    },
+    "equip": {
+      "slot": "body",
+      "bonuses": {
+        "amagic": 3,
+        "dmagic": 3
+      },
+      "styles": []
+    }
+  },
+  "wizard_robe_skirt": {
+    "name": "Wizard robe skirt",
+    "examine": "A blue robe skirt, comfy and faintly arcane.",
+    "value": 2,
+    "icon": {
+      "shape": "robe",
+      "c1": "#2a4a80",
+      "c2": "#1a3a60"
+    },
+    "equip": {
+      "slot": "legs",
+      "bonuses": {
+        "amagic": 2,
+        "dmagic": 2
+      },
+      "styles": []
+    }
+  },
+  "air_rune": {
+    "name": "Air rune",
+    "examine": "A rune humming with the essence of air.",
+    "value": 4,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#b0d8e8",
+      "c2": "#e8e0d0"
+    }
+  },
+  "mind_rune": {
+    "name": "Mind rune",
+    "examine": "A rune that whispers faintly to the mind.",
+    "value": 3,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#d8c8e0",
+      "c2": "#e8e0d0"
+    }
+  },
+  "water_rune": {
+    "name": "Water rune",
+    "examine": "A rune cool and wet to the touch.",
+    "value": 4,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#3a6ab0",
+      "c2": "#e8e0d0"
+    }
+  },
+  "earth_rune": {
+    "name": "Earth rune",
+    "examine": "A rune heavy with the weight of earth.",
+    "value": 4,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#5a7a3a",
+      "c2": "#e8e0d0"
+    }
+  },
+  "fire_rune": {
+    "name": "Fire rune",
+    "examine": "A rune warm with the heart of fire.",
+    "value": 5,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#e86a2a",
+      "c2": "#e8e0d0"
+    }
+  },
+  "chaos_rune": {
+    "name": "Chaos rune",
+    "examine": "A rune crackling with chaotic energy.",
+    "value": 90,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#8a3a3a",
+      "c2": "#e8e0d0"
+    }
+  },
+  "death_rune": {
+    "name": "Death rune",
+    "examine": "A rune cold as a final breath.",
+    "value": 180,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#2a2a2a",
+      "c2": "#e8e0d0"
+    }
+  },
+  "blood_rune": {
+    "name": "Blood rune",
+    "examine": "A rune pulsing with crimson power.",
+    "value": 400,
+    "stackable": true,
+    "icon": {
+      "shape": "rune",
+      "c1": "#a01a1a",
+      "c2": "#e8e0d0"
+    }
+  },
+  "rune_essence": {
+    "name": "Rune essence",
+    "examine": "A blank slab of essence, waiting to be shaped into runes.",
+    "value": 4,
+    "icon": {
+      "shape": "essence",
+      "c1": "#8a9ab0"
+    }
+  },
+  "bones": {
+    "name": "Bones",
+    "examine": "Bones. They deserve a proper burial.",
+    "value": 1,
+    "icon": {
+      "shape": "bone",
+      "c1": "#e0e0d0"
+    },
+    "bone": {
+      "xp": 4.5
+    }
+  },
+  "big_bones": {
+    "name": "Big bones",
+    "examine": "Large, heavy bones from something big.",
+    "value": 15,
+    "icon": {
+      "shape": "bone",
+      "c1": "#d0d0c0",
+      "c2": "#a0a090"
+    },
+    "bone": {
+      "xp": 15
+    }
+  },
+  "ancient_bones": {
+    "name": "Ancient bones",
+    "examine": "Bones older than the town above, thrumming faintly.",
+    "value": 160,
+    "icon": {
+      "shape": "bone",
+      "c1": "#b0a890",
+      "c2": "#5a4a6a"
+    },
+    "bone": {
+      "xp": 72
+    }
+  },
+  "holy_symbol": {
+    "name": "Holy symbol",
+    "examine": "A blessed symbol on a length of string.",
+    "value": 300,
+    "icon": {
+      "shape": "amulet",
+      "c1": "#e8c840",
+      "c2": "#e8e8e0"
+    },
+    "equip": {
+      "slot": "amulet",
+      "bonuses": {
+        "pray": 8
+      },
+      "styles": []
+    }
+  },
+  "raw_shrimps": {
+    "name": "Raw shrimps",
+    "examine": "Raw shrimps. I should cook these first.",
+    "value": 5,
+    "icon": {
+      "shape": "rawfish",
+      "c1": "#d89080"
+    }
+  },
+  "shrimps": {
+    "name": "Shrimps",
+    "examine": "Freshly cooked shrimps, pink and curled.",
+    "value": 6,
+    "icon": {
+      "shape": "fish",
+      "c1": "#d87850"
+    },
+    "food": {
+      "heal": 3
+    }
+  },
+  "raw_sardine": {
+    "name": "Raw sardine",
+    "examine": "A raw sardine. Smells of the sea.",
+    "value": 6,
+    "icon": {
+      "shape": "rawfish",
+      "c1": "#a8b8c0"
+    }
+  },
+  "sardine": {
+    "name": "Sardine",
+    "examine": "A cooked sardine, crisp at the edges.",
+    "value": 7,
+    "icon": {
+      "shape": "fish",
+      "c1": "#c89858"
+    },
+    "food": {
+      "heal": 4
+    }
+  },
+  "raw_trout": {
+    "name": "Raw trout",
+    "examine": "A raw trout, river-fresh.",
+    "value": 12,
+    "icon": {
+      "shape": "rawfish",
+      "c1": "#b87868"
+    }
+  },
+  "trout": {
+    "name": "Trout",
+    "examine": "Nicely cooked trout.",
+    "value": 14,
+    "icon": {
+      "shape": "fish",
+      "c1": "#c88848"
+    },
+    "food": {
+      "heal": 7
+    }
+  },
+  "raw_salmon": {
+    "name": "Raw salmon",
+    "examine": "A raw salmon, thick and pink.",
+    "value": 25,
+    "icon": {
+      "shape": "rawfish",
+      "c1": "#d88870"
+    }
+  },
+  "salmon": {
+    "name": "Salmon",
+    "examine": "A flaky cooked salmon steak.",
+    "value": 30,
+    "icon": {
+      "shape": "fish",
+      "c1": "#d09050"
+    },
+    "food": {
+      "heal": 9
+    }
+  },
+  "raw_chicken": {
+    "name": "Raw chicken",
+    "examine": "Raw chicken. Definitely needs cooking.",
+    "value": 8,
+    "icon": {
+      "shape": "food",
+      "c1": "#e8b0a0"
+    }
+  },
+  "cooked_chicken": {
+    "name": "Cooked chicken",
+    "examine": "A roast chicken leg. Mmm.",
+    "value": 9,
+    "icon": {
+      "shape": "food",
+      "c1": "#b07840"
+    },
+    "food": {
+      "heal": 3
+    }
+  },
+  "bread": {
+    "name": "Bread",
+    "examine": "A warm, crusty loaf.",
+    "value": 12,
+    "icon": {
+      "shape": "food",
+      "c1": "#c8a050",
+      "c2": "#8a6030"
+    },
+    "food": {
+      "heal": 5
+    }
+  },
+  "cake": {
+    "name": "Cake",
+    "examine": "A plain cake, slightly lopsided but sweet.",
+    "value": 20,
+    "icon": {
+      "shape": "food",
+      "c1": "#e0c088",
+      "c2": "#a06030"
+    },
+    "food": {
+      "heal": 4
+    }
+  },
+  "burnt_shrimp": {
+    "name": "Burnt shrimp",
+    "examine": "Oops. Charred beyond recognition.",
+    "value": 1,
+    "icon": {
+      "shape": "food",
+      "c1": "#2a2a2a"
+    }
+  },
+  "burnt_fish": {
+    "name": "Burnt fish",
+    "examine": "A sadly burnt fish.",
+    "value": 1,
+    "icon": {
+      "shape": "food",
+      "c1": "#1a1a1a"
+    }
+  },
+  "potato": {
+    "name": "Potato",
+    "examine": "An earthy potato.",
+    "value": 1,
+    "icon": {
+      "shape": "food",
+      "c1": "#a08858"
+    },
+    "food": {
+      "heal": 1
+    }
+  },
+  "cabbage": {
+    "name": "Cabbage",
+    "examine": "A crisp green cabbage.",
+    "value": 1,
+    "icon": {
+      "shape": "food",
+      "c1": "#6a9a3a"
+    },
+    "food": {
+      "heal": 1
+    }
+  },
+  "onion": {
+    "name": "Onion",
+    "examine": "A pungent onion. It stings your eyes.",
+    "value": 3,
+    "icon": {
+      "shape": "food",
+      "c1": "#d8c8a0"
+    },
+    "food": {
+      "heal": 1
+    }
+  },
+  "logs": {
+    "name": "Logs",
+    "examine": "Sturdy logs cut from a normal tree.",
+    "value": 4,
+    "icon": {
+      "shape": "log",
+      "c1": "#7a5a3a"
+    }
+  },
+  "oak_logs": {
+    "name": "Oak logs",
+    "examine": "Solid oak logs with a tight grain.",
+    "value": 20,
+    "icon": {
+      "shape": "log",
+      "c1": "#6a4a2a"
+    }
+  },
+  "willow_logs": {
+    "name": "Willow logs",
+    "examine": "Supple willow logs, pale and smooth.",
+    "value": 40,
+    "icon": {
+      "shape": "log",
+      "c1": "#8a7a4a"
+    }
+  },
+  "copper_ore": {
+    "name": "Copper ore",
+    "examine": "A chunk of copper ore, green at the seams.",
+    "value": 3,
+    "icon": {
+      "shape": "ore",
+      "c1": "#b07a4a",
+      "c2": "#6a6a6a"
+    }
+  },
+  "tin_ore": {
+    "name": "Tin ore",
+    "examine": "A pale chunk of tin ore.",
+    "value": 3,
+    "icon": {
+      "shape": "ore",
+      "c1": "#b8b8b8",
+      "c2": "#6a6a6a"
+    }
+  },
+  "iron_ore": {
+    "name": "Iron ore",
+    "examine": "A heavy chunk of iron ore.",
+    "value": 17,
+    "icon": {
+      "shape": "ore",
+      "c1": "#7a4a3a",
+      "c2": "#5a5a5a"
+    }
+  },
+  "coal": {
+    "name": "Coal",
+    "examine": "A lump of black coal.",
+    "value": 45,
+    "icon": {
+      "shape": "ore",
+      "c1": "#2a2a2a",
+      "c2": "#4a4a4a"
+    }
+  },
+  "bronze_bar": {
+    "name": "Bronze bar",
+    "examine": "A bronze bar, ready for the anvil.",
+    "value": 8,
+    "icon": {
+      "shape": "bar",
+      "c1": "#a8763a"
+    }
+  },
+  "iron_bar": {
+    "name": "Iron bar",
+    "examine": "An iron bar, ready for the anvil.",
+    "value": 28,
+    "icon": {
+      "shape": "bar",
+      "c1": "#b8b8b8"
+    }
+  },
+  "steel_bar": {
+    "name": "Steel bar",
+    "examine": "A steel bar, ready for the anvil.",
+    "value": 100,
+    "icon": {
+      "shape": "bar",
+      "c1": "#7a7a8a"
+    }
+  },
+  "cowhide": {
+    "name": "Cowhide",
+    "examine": "A freshly taken cowhide.",
+    "value": 2,
+    "icon": {
+      "shape": "hide",
+      "c1": "#8a6a4a"
+    }
+  },
+  "leather": {
+    "name": "Leather",
+    "examine": "A piece of soft worked leather.",
+    "value": 6,
+    "icon": {
+      "shape": "leather",
+      "c1": "#7a5a3a"
+    }
+  },
+  "leather_gloves": {
+    "name": "Leather gloves",
+    "examine": "Snug leather gloves.",
+    "value": 6,
+    "icon": {
+      "shape": "gloves",
+      "c1": "#7a5a3a",
+      "c2": "#5a3a2a"
+    },
+    "equip": {
+      "slot": "hands",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 1,
+        "dslash": 2,
+        "dcrush": 1
+      },
+      "styles": []
+    }
+  },
+  "leather_boots": {
+    "name": "Leather boots",
+    "examine": "Comfortable leather boots.",
+    "value": 6,
+    "icon": {
+      "shape": "boots",
+      "c1": "#7a5a3a",
+      "c2": "#5a3a2a"
+    },
+    "equip": {
+      "slot": "feet",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 1,
+        "dslash": 1,
+        "dcrush": 1
+      },
+      "styles": []
+    }
+  },
+  "leather_cowl": {
+    "name": "Leather cowl",
+    "examine": "A leather cowl that keeps the wind off.",
+    "value": 6,
+    "icon": {
+      "shape": "hat",
+      "c1": "#7a5a3a",
+      "c2": "#5a3a2a"
+    },
+    "equip": {
+      "slot": "head",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 1,
+        "dslash": 2,
+        "dcrush": 2
+      },
+      "styles": []
+    }
+  },
+  "leather_body": {
+    "name": "Leather body",
+    "examine": "A tough leather body.",
+    "value": 21,
+    "icon": {
+      "shape": "body",
+      "c1": "#7a5a3a",
+      "c2": "#5a3a2a"
+    },
+    "equip": {
+      "slot": "body",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 2,
+        "dslash": 2,
+        "dcrush": 2
+      },
+      "styles": []
+    }
+  },
+  "leather_chaps": {
+    "name": "Leather chaps",
+    "examine": "Sturdy leather chaps.",
+    "value": 8,
+    "icon": {
+      "shape": "legs",
+      "c1": "#7a5a3a",
+      "c2": "#5a3a2a"
+    },
+    "equip": {
+      "slot": "legs",
+      "req": {
+        "defence": 1
+      },
+      "bonuses": {
+        "dstab": 2,
+        "dslash": 3,
+        "dcrush": 4
+      },
+      "styles": []
+    }
+  },
+  "cape": {
+    "name": "Cape",
+    "examine": "A bright red cape.",
+    "value": 32,
+    "icon": {
+      "shape": "cape",
+      "c1": "#a02828",
+      "c2": "#701818"
+    },
+    "equip": {
+      "slot": "cape",
+      "bonuses": {
+        "dstab": 1,
+        "dslash": 1,
+        "dcrush": 1,
+        "drange": 1
+      },
+      "styles": []
+    }
+  },
+  "gold_ring": {
+    "name": "Gold ring",
+    "examine": "A simple gold ring.",
+    "value": 350,
+    "icon": {
+      "shape": "ring",
+      "c1": "#e8c840"
+    },
+    "equip": {
+      "slot": "ring",
+      "bonuses": {},
+      "styles": []
+    }
+  },
+  "amulet_of_strength": {
+    "name": "Amulet of strength",
+    "examine": "An amulet that thrums with raw power.",
+    "value": 2025,
+    "icon": {
+      "shape": "amulet",
+      "c1": "#a02828",
+      "c2": "#e8c840"
+    },
+    "equip": {
+      "slot": "amulet",
+      "bonuses": {
+        "strength": 10
+      },
+      "styles": []
+    }
+  },
+  "sigil_amulet": {
+    "name": "Sigil amulet",
+    "examine": "An amulet etched with a softly glowing sigil.",
+    "value": 1000,
+    "icon": {
+      "shape": "amulet",
+      "c1": "#5a4a8a",
+      "c2": "#b0d8e8"
+    },
+    "equip": {
+      "slot": "amulet",
+      "bonuses": {
+        "amagic": 6,
+        "dmagic": 6
+      },
+      "styles": []
+    }
+  },
+  "bakers_apron": {
+    "name": "Baker's apron",
+    "examine": "A flour-dusted baker's apron.",
+    "value": 2,
+    "icon": {
+      "shape": "body",
+      "c1": "#e8e0d0",
+      "c2": "#c8b8a0"
+    },
+    "equip": {
+      "slot": "body",
+      "bonuses": {},
+      "styles": []
+    }
+  },
+  "stolen_crate": {
+    "name": "Stolen crate",
+    "examine": "A heavy crate that definitely is not yours.",
+    "value": 1,
+    "icon": {
+      "shape": "crate",
+      "c1": "#8a6a3a"
+    }
+  }
+}

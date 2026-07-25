@@ -1,0 +1,280 @@
+[
+  {
+    "id": "bakers_appetite",
+    "name": "The Baker's Appetite",
+    "description": "Elma the baker has been on her feet since dawn without a bite to eat. Bring her something to eat.",
+    "questPoints": 1,
+    "startNpc": "baker_elma",
+    "stages": [
+      "Elma the baker is too busy to eat. She asked me to bring her 2 cooked shrimps.",
+      "I brought Elma the shrimps."
+    ],
+    "rewards": {
+      "xp": { "cooking": 150 },
+      "items": [ { "item": "coins", "qty": 100 }, { "item": "bread", "qty": 3 } ]
+    },
+    "dialogue": {
+      "start": {
+        "speaker": "npc",
+        "text": "Oh, thank goodness — a customer! No, wait. You look helpful. Are you helpful? You look helpful.",
+        "cond": { "kind": "questStage", "quest": "bakers_appetite", "op": "eq", "value": -1 },
+        "condElse": "check_items",
+        "next": "intro2"
+      },
+      "intro2": {
+        "speaker": "npc",
+        "text": "I'm Elma. I run the bakery, and since first light I've kneaded, rolled and glazed without a single crumb passing my own lips.",
+        "next": "intro3"
+      },
+      "intro3": {
+        "speaker": "npc",
+        "text": "My stomach is growling louder than the oven roars. Could you bring me two cooked shrimps? The river east of town crawls with them, and you're welcome to my range.",
+        "options": [
+          { "text": "Of course. Two shrimps, coming right up.", "next": "accept" },
+          { "text": "A baker who can't bake for herself? Really?", "next": "tease" },
+          { "text": "I'm afraid I can't help right now.", "next": "decline" }
+        ]
+      },
+      "tease": {
+        "speaker": "player",
+        "text": "A baker who can't bake for herself? Really?",
+        "next": "tease2"
+      },
+      "tease2": {
+        "speaker": "npc",
+        "text": "I bake for the whole town, dear. There's never a crust left for me. Now — will you help or not?",
+        "options": [
+          { "text": "All right, I'll fetch your shrimps.", "next": "accept" },
+          { "text": "Sorry, I've no time for errands.", "next": "decline" }
+        ]
+      },
+      "accept": {
+        "speaker": "player",
+        "text": "Two cooked shrimps. Leave it to me.",
+        "action": { "kind": "startQuest", "quest": "bakers_appetite" },
+        "next": "accept2"
+      },
+      "accept2": {
+        "speaker": "npc",
+        "text": "Oh, bless you. Fresh from the pan, mind — none of that burnt nonsense.",
+        "action": { "kind": "setStage", "quest": "bakers_appetite", "stage": 0 }
+      },
+      "decline": {
+        "speaker": "npc",
+        "text": "Then step aside, dear — this bread won't sell itself. Come back if you change your mind."
+      },
+      "check_items": {
+        "speaker": "npc",
+        "text": "Oh! You have them! I can smell them from here!",
+        "cond": { "kind": "hasItems", "items": { "shrimps": 2 } },
+        "condElse": "reminder",
+        "next": "deliver"
+      },
+      "reminder": {
+        "speaker": "npc",
+        "text": "Two cooked shrimps, dear. Net them at the fishing spots by the river, east of town, and cook them on my range if you like."
+      },
+      "deliver": {
+        "speaker": "player",
+        "text": "Two cooked shrimps, as promised.",
+        "action": { "kind": "takeItems", "items": { "shrimps": 2 } },
+        "next": "thanks"
+      },
+      "thanks": {
+        "speaker": "npc",
+        "text": "She devours them in two bites. Ohh, that's better. Here — a little coin for your trouble, and fresh bread. Always fresh bread.",
+        "action": { "kind": "completeQuest", "quest": "bakers_appetite" }
+      }
+    }
+  },
+  {
+    "id": "green_menace",
+    "name": "Green Menace",
+    "description": "Goblins are massing in the fields west of Eastvale. Captain Rowan of the town watch wants them culled.",
+    "questPoints": 2,
+    "startNpc": "captain_rowan",
+    "killTask": { "npc": "goblin", "count": 8, "stageActive": 0 },
+    "stages": [
+      "Captain Rowan asked me to thin out the goblins west of town. I need to kill 8 of them.",
+      "The goblins are dealt with. I should report back to Captain Rowan.",
+      "I reported the rout of the goblins to Captain Rowan. Eastvale is safe, for now."
+    ],
+    "rewards": {
+      "xp": { "attack": 300, "hitpoints": 100 },
+      "items": [ { "item": "steel_sword", "qty": 1 }, { "item": "coins", "qty": 200 } ]
+    },
+    "dialogue": {
+      "start": {
+        "speaker": "npc",
+        "text": "Halt! State your business in Eastvale.",
+        "cond": { "kind": "questStage", "quest": "green_menace", "op": "eq", "value": -1 },
+        "condElse": "s1check",
+        "next": "intro2"
+      },
+      "intro2": {
+        "speaker": "npc",
+        "text": "At ease. Captain Rowan, town watch. We've got goblins massing west of here — bold as brass since the last patrol came back short-handed.",
+        "next": "intro3"
+      },
+      "intro3": {
+        "speaker": "npc",
+        "text": "I need someone to bleed their numbers down. Eight goblins, in the dirt, west past the cow field. Do that and I'll see you paid in steel and coin.",
+        "options": [
+          { "text": "Consider it done, Captain.", "next": "accept" },
+          { "text": "Why not send your own guards?", "next": "why" },
+          { "text": "Find another sell-sword.", "next": "decline" }
+        ]
+      },
+      "why": {
+        "speaker": "player",
+        "text": "Why not send your own guards?",
+        "next": "why2"
+      },
+      "why2": {
+        "speaker": "npc",
+        "text": "Because my guards hold this plaza, and a town with no watch is a feast for worse things than goblins. You, however, look resourceful. In or out?",
+        "options": [
+          { "text": "In. Eight goblins, no more.", "next": "accept" },
+          { "text": "Out. This isn't my fight.", "next": "decline" }
+        ]
+      },
+      "accept": {
+        "speaker": "player",
+        "text": "Consider it done, Captain.",
+        "action": { "kind": "startQuest", "quest": "green_menace" },
+        "next": "accept2"
+      },
+      "accept2": {
+        "speaker": "npc",
+        "text": "Good. Head west past the cow field and follow the shrieking. Come back when eight of them won't be getting up again.",
+        "action": { "kind": "setStage", "quest": "green_menace", "stage": 0 }
+      },
+      "decline": {
+        "speaker": "npc",
+        "text": "Then keep clear of the west field, civilian. It's no place for sightseers."
+      },
+      "s1check": {
+        "speaker": "npc",
+        "text": "Report.",
+        "cond": { "kind": "questStage", "quest": "green_menace", "op": "eq", "value": 1 },
+        "condElse": "fighting",
+        "next": "report"
+      },
+      "fighting": {
+        "speaker": "npc",
+        "text": "The west field still crawls with green. Eight goblins — no less. Back to it, soldier."
+      },
+      "report": {
+        "speaker": "player",
+        "text": "Eight goblins down, Captain. The field is quiet.",
+        "next": "report2"
+      },
+      "report2": {
+        "speaker": "npc",
+        "text": "He clasps your shoulder. Fine work. Eastvale sleeps easier tonight. Take this blade — you've earned the right to carry steel.",
+        "action": { "kind": "completeQuest", "quest": "green_menace" }
+      }
+    }
+  },
+  {
+    "id": "runic_resonance",
+    "name": "Runic Resonance",
+    "description": "Sage Wilfred believes the valley's altars are drifting out of tune. He needs fire runes for a ritual to set them right.",
+    "questPoints": 2,
+    "startNpc": "sage_wilfred",
+    "requirements": { "skills": { "runecrafting": 5 } },
+    "stages": [
+      "Sage Wilfred asked me to bring him 10 fire runes so he can complete his resonance ritual.",
+      "I have the fire runes Wilfred needs. Time to bring them to him.",
+      "Wilfred completed the ritual and the altars sing true again. He gave me a sigil amulet."
+    ],
+    "rewards": {
+      "xp": { "runecrafting": 500 },
+      "items": [ { "item": "sigil_amulet", "qty": 1 }, { "item": "air_rune", "qty": 30 } ]
+    },
+    "dialogue": {
+      "start": {
+        "speaker": "npc",
+        "text": "Ah. Another soul drawn to the hum beneath the world.",
+        "cond": { "kind": "questStage", "quest": "runic_resonance", "op": "eq", "value": -1 },
+        "condElse": "check_items",
+        "next": "reqcheck"
+      },
+      "reqcheck": {
+        "speaker": "npc",
+        "text": "I am Wilfred, sage of this valley. I study the resonance between essence and altar — and I need an assistant who already knows the craft.",
+        "cond": { "kind": "skill", "skill": "runecrafting", "level": 5 },
+        "condElse": "tooweak",
+        "next": "intro2"
+      },
+      "tooweak": {
+        "speaker": "npc",
+        "text": "The work I have would unravel a novice's mind. Reach Runecrafting level 5 first — mine essence at the gravel pit north-east of town and shape it at the air altar here. Grow, then return."
+      },
+      "intro2": {
+        "speaker": "npc",
+        "text": "You feel it too, don't you? The altars sing, each on its own note. Lately the fire altar's note has gone... flat.",
+        "next": "intro3"
+      },
+      "intro3": {
+        "speaker": "npc",
+        "text": "I mean to re-tune it with a resonance ritual, but the rite demands fuel: ten fire runes, no more, no less. Bring them to me.",
+        "options": [
+          { "text": "Ten fire runes. I'll see it done.", "next": "accept" },
+          { "text": "What will the ritual do?", "next": "lore" },
+          { "text": "I want no part of strange rituals.", "next": "decline" }
+        ]
+      },
+      "lore": {
+        "speaker": "player",
+        "text": "What will the ritual do?",
+        "next": "lore2"
+      },
+      "lore2": {
+        "speaker": "npc",
+        "text": "Align the altars, steady the flow of magic through the valley — and, between us, prove the theories of a certain sage correct. Will you fetch my runes?",
+        "options": [
+          { "text": "Yes. Ten fire runes, coming up.", "next": "accept" },
+          { "text": "Not today, sage.", "next": "decline" }
+        ]
+      },
+      "accept": {
+        "speaker": "player",
+        "text": "Ten fire runes. I'll see it done.",
+        "action": { "kind": "startQuest", "quest": "runic_resonance" },
+        "next": "accept2"
+      },
+      "accept2": {
+        "speaker": "npc",
+        "text": "Splendid. The fire altar lies in the northern wilds, past the skeletons — do be careful what you wake up there.",
+        "action": { "kind": "setStage", "quest": "runic_resonance", "stage": 0 }
+      },
+      "decline": {
+        "speaker": "npc",
+        "text": "Then may the hum keep you, until curiosity wins. It usually does."
+      },
+      "check_items": {
+        "speaker": "npc",
+        "text": "You return — and the air around you crackles. You have my runes!",
+        "cond": { "kind": "hasItems", "items": { "fire_rune": 10 } },
+        "condElse": "reminder",
+        "next": "deliver"
+      },
+      "reminder": {
+        "speaker": "npc",
+        "text": "Ten fire runes, friend. Craft them at the fire altar in the northern wilds, or trade with those who can."
+      },
+      "deliver": {
+        "speaker": "player",
+        "text": "Ten fire runes, as the ritual demands.",
+        "action": { "kind": "takeItems", "items": { "fire_rune": 10 } },
+        "next": "ritual"
+      },
+      "ritual": {
+        "speaker": "npc",
+        "text": "He lays the runes in a ring and they flare, one by one, like embers waking. Yes... YES! The note holds true! Take this sigil — it will steady your own casting. The valley thanks you.",
+        "action": { "kind": "completeQuest", "quest": "runic_resonance" }
+      }
+    }
+  }
+]

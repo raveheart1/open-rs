@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open RS</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="page">
+      <div id="frame">
+        <div id="leftcol">
+          <div id="viewport-wrap" class="inset">
+            <canvas id="world" width="525" height="365"></canvas>
+            <canvas id="hover-text" width="525" height="14"></canvas>
+          </div>
+          <div id="chatbox" class="stone">
+            <div id="chat-tabs">
+              <button class="chat-tab active" data-filter="all">All</button>
+              <button class="chat-tab" data-filter="game">Game</button>
+              <button class="chat-tab" data-filter="public">Public</button>
+              <button class="chat-tab" data-filter="private">Private</button>
+              <button class="chat-tab" data-filter="clan">Clan</button>
+              <button class="chat-tab" data-filter="trade">Trade</button>
+            </div>
+            <div id="chat-lines"></div>
+            <div id="chat-input-row">
+              <span id="chat-prompt">&gt;</span>
+              <input id="chat-input" type="text" maxlength="120" autocomplete="off" spellcheck="false" />
+            </div>
+          </div>
+        </div>
+        <div id="rightcol" class="stone">
+          <div id="tab-strip"></div>
+          <div id="tab-content" class="inset"></div>
+        </div>
+        <div id="modal-layer"></div>
+        <div id="tooltip" class="hidden"></div>
+        <div id="login-overlay"></div>
+      </div>
+    </div>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

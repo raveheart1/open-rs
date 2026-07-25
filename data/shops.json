@@ -1,0 +1,53 @@
+{
+  "general_store": {
+    "name": "Eastvale General Store",
+    "restockTicks": 25,
+    "stock": [
+      { "item": "tinderbox", "qty": 5 },
+      { "item": "hammer", "qty": 5 },
+      { "item": "knife", "qty": 5 },
+      { "item": "needle", "qty": 5 },
+      { "item": "thread", "qty": 20 },
+      { "item": "chisel", "qty": 3 },
+      { "item": "small_fishing_net", "qty": 5 },
+      { "item": "fishing_rod", "qty": 5 },
+      { "item": "fly_fishing_rod", "qty": 5 },
+      { "item": "fishing_bait", "qty": 100 },
+      { "item": "bronze_axe", "qty": 3 },
+      { "item": "bronze_pickaxe", "qty": 3 },
+      { "item": "bowstring", "qty": 10 },
+      { "item": "feather", "qty": 200 },
+      { "item": "bronze_arrowheads", "qty": 50 },
+      { "item": "iron_arrowheads", "qty": 30 },
+      { "item": "cape", "qty": 3 },
+      { "item": "holy_symbol", "qty": 3 },
+      { "item": "bread", "qty": 5 }
+    ],
+    "buysAnything": true
+  },
+  "weapon_shop": {
+    "name": "Garrick's Fine Blades",
+    "restockTicks": 25,
+    "stock": [
+      { "item": "bronze_dagger", "qty": 3 },
+      { "item": "bronze_sword", "qty": 3 },
+      { "item": "bronze_scimitar", "qty": 2 },
+      { "item": "iron_dagger", "qty": 3 },
+      { "item": "iron_sword", "qty": 3 },
+      { "item": "iron_scimitar", "qty": 2 },
+      { "item": "steel_dagger", "qty": 2 },
+      { "item": "steel_sword", "qty": 2 },
+      { "item": "steel_scimitar", "qty": 1 },
+      { "item": "bronze_2h_sword", "qty": 2 },
+      { "item": "iron_2h_sword", "qty": 1 },
+      { "item": "shortbow", "qty": 3 },
+      { "item": "longbow", "qty": 2 },
+      { "item": "bronze_arrow", "qty": 100 },
+      { "item": "iron_arrow", "qty": 50 },
+      { "item": "staff", "qty": 3 },
+      { "item": "staff_of_air", "qty": 2 },
+      { "item": "staff_of_fire", "qty": 2 }
+    ],
+    "buysAnything": false
+  }
+}

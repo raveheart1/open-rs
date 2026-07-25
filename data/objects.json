@@ -1,0 +1,615 @@
+{
+  "tree_normal": {
+    "name": "Tree",
+    "examine": "A common tree, good for firewood.",
+    "options": [
+      "Chop down"
+    ],
+    "resource": {
+      "skill": "woodcutting",
+      "level": 1,
+      "toolKind": "axe",
+      "xp": 25,
+      "low": 64,
+      "high": 200,
+      "product": {
+        "item": "logs",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 30,
+      "depletedState": "stump",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "tree",
+      "c1": "#3a6a2a",
+      "c2": "#5a4a2a",
+      "scale": 1
+    }
+  },
+  "tree_oak": {
+    "name": "Oak tree",
+    "examine": "A sturdy oak with a broad, gnarled trunk.",
+    "options": [
+      "Chop down"
+    ],
+    "resource": {
+      "skill": "woodcutting",
+      "level": 15,
+      "toolKind": "axe",
+      "xp": 37.5,
+      "low": 32,
+      "high": 100,
+      "product": {
+        "item": "oak_logs",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 40,
+      "depletedState": "stump",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "tree",
+      "c1": "#4a5a2a",
+      "c2": "#6a5a3a",
+      "scale": 1.1
+    }
+  },
+  "tree_willow": {
+    "name": "Willow tree",
+    "examine": "A drooping willow, swaying over the riverbank.",
+    "options": [
+      "Chop down"
+    ],
+    "resource": {
+      "skill": "woodcutting",
+      "level": 30,
+      "toolKind": "axe",
+      "xp": 67.5,
+      "low": 16,
+      "high": 60,
+      "product": {
+        "item": "willow_logs",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 50,
+      "depletedState": "stump",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "tree",
+      "c1": "#6a8a4a",
+      "c2": "#7a7a5a",
+      "scale": 1.1
+    }
+  },
+  "rock_copper": {
+    "name": "Copper rock",
+    "examine": "A rock veined with orange-brown copper.",
+    "options": [
+      "Mine"
+    ],
+    "resource": {
+      "skill": "mining",
+      "level": 1,
+      "toolKind": "pickaxe",
+      "xp": 17.5,
+      "low": 96,
+      "high": 220,
+      "product": {
+        "item": "copper_ore",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 12,
+      "depletedState": "depleted",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "rock",
+      "c1": "#b07a4a",
+      "c2": "#6a6a6a"
+    }
+  },
+  "rock_tin": {
+    "name": "Tin rock",
+    "examine": "A rock flecked with pale tin.",
+    "options": [
+      "Mine"
+    ],
+    "resource": {
+      "skill": "mining",
+      "level": 1,
+      "toolKind": "pickaxe",
+      "xp": 17.5,
+      "low": 96,
+      "high": 220,
+      "product": {
+        "item": "tin_ore",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 12,
+      "depletedState": "depleted",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "rock",
+      "c1": "#b0b0b0",
+      "c2": "#6a6a6a"
+    }
+  },
+  "rock_iron": {
+    "name": "Iron rock",
+    "examine": "A rock rust-red with iron.",
+    "options": [
+      "Mine"
+    ],
+    "resource": {
+      "skill": "mining",
+      "level": 15,
+      "toolKind": "pickaxe",
+      "xp": 35,
+      "low": 60,
+      "high": 160,
+      "product": {
+        "item": "iron_ore",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 25,
+      "depletedState": "depleted",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "rock",
+      "c1": "#7a4a3a",
+      "c2": "#5a5a5a"
+    }
+  },
+  "rock_coal": {
+    "name": "Coal rock",
+    "examine": "A rock seam of near-black coal.",
+    "options": [
+      "Mine"
+    ],
+    "resource": {
+      "skill": "mining",
+      "level": 30,
+      "toolKind": "pickaxe",
+      "xp": 50,
+      "low": 24,
+      "high": 90,
+      "product": {
+        "item": "coal",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 60,
+      "depletedState": "depleted",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "rock",
+      "c1": "#2a2a2a",
+      "c2": "#4a4a4a"
+    }
+  },
+  "rock_essence": {
+    "name": "Rune essence rock",
+    "examine": "A grey-blue rock that hums when you touch it.",
+    "options": [
+      "Mine"
+    ],
+    "resource": {
+      "skill": "mining",
+      "level": 1,
+      "toolKind": "pickaxe",
+      "xp": 5,
+      "low": 120,
+      "high": 250,
+      "product": {
+        "item": "rune_essence",
+        "min": 1,
+        "max": 1
+      },
+      "respawnTicks": 0,
+      "depletedState": "depleted",
+      "rollEveryTicks": 4
+    },
+    "render": {
+      "kind": "rock",
+      "c1": "#8a9ab0",
+      "c2": "#5a6a7a"
+    }
+  },
+  "fish_net_spot": {
+    "name": "Fishing spot",
+    "examine": "Small fish dart about in the shallows here.",
+    "options": [
+      "Net"
+    ],
+    "fishing": {
+      "toolKind": "net",
+      "catches": [
+        {
+          "item": "raw_shrimps",
+          "level": 1,
+          "xp": 10,
+          "low": 96,
+          "high": 256
+        },
+        {
+          "item": "raw_sardine",
+          "level": 5,
+          "xp": 20,
+          "low": 48,
+          "high": 192
+        }
+      ],
+      "rollEveryTicks": 5
+    },
+    "render": {
+      "kind": "spot",
+      "c1": "#3a6aaa",
+      "c2": "#9ad0e8"
+    }
+  },
+  "fish_rod_spot": {
+    "name": "Fishing spot",
+    "examine": "Ripples suggest sardines feeding below.",
+    "options": [
+      "Bait"
+    ],
+    "fishing": {
+      "toolKind": "rod",
+      "catches": [
+        {
+          "item": "raw_sardine",
+          "level": 5,
+          "xp": 20,
+          "low": 48,
+          "high": 192
+        }
+      ],
+      "rollEveryTicks": 5
+    },
+    "render": {
+      "kind": "spot",
+      "c1": "#3a6aaa",
+      "c2": "#c0e0f0"
+    }
+  },
+  "fish_fly_spot": {
+    "name": "Fishing spot",
+    "examine": "Trout leap at flies in the fast water.",
+    "options": [
+      "Lure"
+    ],
+    "fishing": {
+      "toolKind": "flyrod",
+      "catches": [
+        {
+          "item": "raw_trout",
+          "level": 20,
+          "xp": 50,
+          "low": 48,
+          "high": 192
+        },
+        {
+          "item": "raw_salmon",
+          "level": 30,
+          "xp": 70,
+          "low": 24,
+          "high": 96
+        }
+      ],
+      "rollEveryTicks": 5
+    },
+    "render": {
+      "kind": "spot",
+      "c1": "#2a5a9a",
+      "c2": "#9ad0e8"
+    }
+  },
+  "furnace": {
+    "name": "Furnace",
+    "examine": "A roaring furnace, hot enough to melt ore.",
+    "options": [
+      "Smelt"
+    ],
+    "kind": "furnace",
+    "render": {
+      "kind": "furnace",
+      "c1": "#7a5a4a",
+      "c2": "#e86a2a"
+    }
+  },
+  "anvil": {
+    "name": "Anvil",
+    "examine": "A heavy anvil, dented by a thousand hammer blows.",
+    "options": [
+      "Smith"
+    ],
+    "kind": "anvil",
+    "render": {
+      "kind": "anvil",
+      "c1": "#5a5a6a",
+      "c2": "#3a3a4a"
+    }
+  },
+  "range": {
+    "name": "Range",
+    "examine": "A cook's range, warm and smelling of bread.",
+    "options": [
+      "Cook"
+    ],
+    "kind": "range",
+    "render": {
+      "kind": "range",
+      "c1": "#8a4a2a",
+      "c2": "#e8a030"
+    }
+  },
+  "altar_air": {
+    "name": "Air altar",
+    "examine": "A weathered altar. The air around it moves of its own accord.",
+    "options": [
+      "Craft-rune"
+    ],
+    "kind": "altar_rune",
+    "runeAltar": "air_rune",
+    "render": {
+      "kind": "altar",
+      "c1": "#d8d0c0",
+      "c2": "#b0d8e8"
+    }
+  },
+  "altar_mind": {
+    "name": "Mind altar",
+    "examine": "A low altar etched with spirals that hurt to follow.",
+    "options": [
+      "Craft-rune"
+    ],
+    "kind": "altar_rune",
+    "runeAltar": "mind_rune",
+    "render": {
+      "kind": "altar",
+      "c1": "#d8d0c0",
+      "c2": "#d8c8e0"
+    }
+  },
+  "altar_water": {
+    "name": "Water altar",
+    "examine": "An altar slick with dew, even in the dry season.",
+    "options": [
+      "Craft-rune"
+    ],
+    "kind": "altar_rune",
+    "runeAltar": "water_rune",
+    "render": {
+      "kind": "altar",
+      "c1": "#d8d0c0",
+      "c2": "#3a6ab0"
+    }
+  },
+  "altar_earth": {
+    "name": "Earth altar",
+    "examine": "A squat altar half-swallowed by the ground.",
+    "options": [
+      "Craft-rune"
+    ],
+    "kind": "altar_rune",
+    "runeAltar": "earth_rune",
+    "render": {
+      "kind": "altar",
+      "c1": "#d8d0c0",
+      "c2": "#5a7a3a"
+    }
+  },
+  "altar_fire": {
+    "name": "Fire altar",
+    "examine": "A scorched altar, warm to the touch.",
+    "options": [
+      "Craft-rune"
+    ],
+    "kind": "altar_rune",
+    "runeAltar": "fire_rune",
+    "render": {
+      "kind": "altar",
+      "c1": "#d8d0c0",
+      "c2": "#e86a2a"
+    }
+  },
+  "altar_chaos": {
+    "name": "Chaos altar",
+    "examine": "A cracked altar pulsing with ugly, delicious power.",
+    "options": [
+      "Craft-rune"
+    ],
+    "kind": "altar_rune",
+    "runeAltar": "chaos_rune",
+    "render": {
+      "kind": "altar",
+      "c1": "#4a4a4a",
+      "c2": "#8a3a3a"
+    }
+  },
+  "altar_prayer": {
+    "name": "Altar",
+    "examine": "The church altar, polished by generations of prayer.",
+    "options": [
+      "Pray"
+    ],
+    "kind": "altar_prayer",
+    "render": {
+      "kind": "altar",
+      "c1": "#e8e0c8",
+      "c2": "#c8a030"
+    }
+  },
+  "bank_booth": {
+    "name": "Bank booth",
+    "examine": "A polished counter with a brass grille.",
+    "options": [
+      "Bank"
+    ],
+    "kind": "bank",
+    "render": {
+      "kind": "bank",
+      "c1": "#8a7a5a",
+      "c2": "#c8b060"
+    }
+  },
+  "stall_bakery": {
+    "name": "Bakery stall",
+    "examine": "Loaves and cakes, guarded only by a distracted trader.",
+    "options": [
+      "Steal-from"
+    ],
+    "stall": {
+      "level": 5,
+      "xp": 16,
+      "loot": [
+        {
+          "item": "bread",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "cake",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "potato",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "respawnTicks": 20
+    },
+    "render": {
+      "kind": "stall",
+      "c1": "#a03a2a",
+      "c2": "#e0d0b0"
+    }
+  },
+  "stall_veg": {
+    "name": "Vegetable stall",
+    "examine": "Crates of muddy vegetables from the outlying farms.",
+    "options": [
+      "Steal-from"
+    ],
+    "stall": {
+      "level": 2,
+      "xp": 10,
+      "loot": [
+        {
+          "item": "potato",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "onion",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "cabbage",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "respawnTicks": 20
+    },
+    "render": {
+      "kind": "stall",
+      "c1": "#4a7a3a",
+      "c2": "#e0d0b0"
+    }
+  },
+  "ladder_down": {
+    "name": "Ladder",
+    "examine": "A rope ladder dropping into darkness.",
+    "options": [
+      "Climb-down"
+    ],
+    "kind": "ladder_down",
+    "ladderTo": {
+      "x": 100,
+      "y": 10,
+      "z": 1
+    },
+    "render": {
+      "kind": "ladder",
+      "c1": "#7a5a3a",
+      "c2": "#4a3a2a"
+    }
+  },
+  "ladder_up": {
+    "name": "Ladder",
+    "examine": "A rope ladder leading up toward daylight.",
+    "options": [
+      "Climb-up"
+    ],
+    "kind": "ladder_up",
+    "ladderTo": {
+      "x": 100,
+      "y": 10,
+      "z": 0
+    },
+    "render": {
+      "kind": "ladder",
+      "c1": "#7a5a3a",
+      "c2": "#4a3a2a"
+    }
+  },
+  "crate": {
+    "name": "Crate",
+    "examine": "A slatted wooden crate. It rattles when kicked.",
+    "options": [],
+    "kind": "decor",
+    "render": {
+      "kind": "crate",
+      "c1": "#8a6a3a",
+      "c2": "#6a4a2a"
+    }
+  },
+  "barrel": {
+    "name": "Barrel",
+    "examine": "A stout barrel, hoop-bound and slightly damp.",
+    "options": [],
+    "kind": "decor",
+    "render": {
+      "kind": "barrel",
+      "c1": "#6a4a2a",
+      "c2": "#4a3a2a"
+    }
+  },
+  "table": {
+    "name": "Table",
+    "examine": "A plain wooden table, scrubbed clean.",
+    "options": [],
+    "kind": "decor",
+    "render": {
+      "kind": "table",
+      "c1": "#7a5a3a",
+      "c2": "#5a4a2a"
+    }
+  },
+  "counter": {
+    "name": "Counter",
+    "examine": "A shop counter, worn smooth by coins and elbows.",
+    "options": [],
+    "kind": "decor",
+    "render": {
+      "kind": "counter",
+      "c1": "#8a6a4a",
+      "c2": "#6a4a2a"
+    }
+  }
+}
